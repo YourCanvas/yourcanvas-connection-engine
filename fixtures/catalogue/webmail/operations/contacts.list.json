@@ -1,0 +1,76 @@
+{
+  "id": "contacts.list",
+  "title": "List contacts",
+  "description": "Your contacts: name, address and whether they are online.",
+  "effect": "read",
+  "input": {
+    "type": "object",
+    "properties": {},
+    "additionalProperties": false
+  },
+  "output": {
+    "type": "object",
+    "properties": {
+      "items": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "minLength": 1
+            },
+            "name": {
+              "type": "string"
+            },
+            "email": {
+              "type": "string"
+            },
+            "state": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "id",
+            "name",
+            "email",
+            "state"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "required": [
+      "items"
+    ],
+    "additionalProperties": false
+  },
+  "steps": [
+    {
+      "goto": "/contacts"
+    },
+    {
+      "extract": {
+        "items": {
+          "page": "#addressbook li.contact",
+          "each": {
+            "id": {
+              "get": "@data-id"
+            },
+            "name": {
+              "css": ".name"
+            },
+            "email": {
+              "css": ".email"
+            },
+            "state": {
+              "css": "wm-presence .state"
+            }
+          }
+        }
+      },
+      "as": "contacts"
+    }
+  ],
+  "returns": "contacts"
+}

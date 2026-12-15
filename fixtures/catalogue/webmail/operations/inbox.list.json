@@ -1,0 +1,53 @@
+{
+  "id": "inbox.list",
+  "title": "List inbox",
+  "description": "The messages in your inbox, newest first: sender, subject, time received and whether they are unread.",
+  "effect": "read",
+  "input": {
+    "type": "object",
+    "properties": { "unreadOnly": { "type": "boolean" } },
+    "additionalProperties": false
+  },
+  "output": {
+    "type": "object",
+    "properties": {
+      "items": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "id": { "type": "string", "minLength": 1 },
+            "from": { "type": "string" },
+            "subject": { "type": "string" },
+            "receivedAt": { "type": "string", "minLength": 1 },
+            "unread": { "type": "boolean" }
+          },
+          "required": ["id", "from", "subject", "receivedAt", "unread"],
+          "additionalProperties": false
+        }
+      }
+    },
+    "required": ["items"],
+    "additionalProperties": false
+  },
+  "steps": [
+    { "goto": "/inbox", "query": { "unread": { "when": "input.unreadOnly", "value": "1" } } },
+    {
+      "extract": {
+        "items": {
+          "css": "#messages li.message",
+          "each": {
+            "id": { "get": "@data-id" },
+            "from": { "css": ".from" },
+            "subject": { "css": ".subject" },
+            "receivedAt": { "css": "time.received", "get": "@datetime", "type": "date" },
+            "unread": { "self": "[data-unread='true']", "get": "exists" }
+          }
+        }
+      },
+      "as": "inbox"
+    }
+  ],
+  "returns": "inbox",
+  "empty": { "selector": "#inbox-empty" }
+}

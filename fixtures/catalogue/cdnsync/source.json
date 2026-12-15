@@ -1,0 +1,20 @@
+{
+  "id": "cdnsync",
+  "name": "Chats (test site that syncs from numbered hosts)",
+  "category": "social",
+  "settings": {
+    "type": "object",
+    "properties": {
+      "server": { "type": "string", "format": "url", "description": "The site's address, such as http://127.0.0.1:8080." }
+    },
+    "required": ["server"],
+    "additionalProperties": false
+  },
+  "origins": ["{settings.server}", "https://*.cdn.lab.test"],
+  "operationOrigins": ["{settings.server}"],
+  "login": { "url": "{settings.server}/" },
+  "account": { "page": "#account" },
+  "signedOut": "#qr",
+  "signedIn": "#pane-side",
+  "pacing": { "minIntervalMs": 0 }
+}

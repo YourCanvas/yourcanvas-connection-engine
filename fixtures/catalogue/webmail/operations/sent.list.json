@@ -1,0 +1,49 @@
+{
+  "id": "sent.list",
+  "title": "List sent mail",
+  "description": "The messages you have sent, newest first: recipient, copy, subject and time sent.",
+  "effect": "read",
+  "input": { "type": "object", "properties": {}, "additionalProperties": false },
+  "output": {
+    "type": "object",
+    "properties": {
+      "items": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "id": { "type": "string", "minLength": 1 },
+            "to": { "type": "string" },
+            "cc": { "type": ["string", "null"] },
+            "subject": { "type": "string" },
+            "sentAt": { "type": "string", "minLength": 1 }
+          },
+          "required": ["id", "to", "cc", "subject", "sentAt"],
+          "additionalProperties": false
+        }
+      }
+    },
+    "required": ["items"],
+    "additionalProperties": false
+  },
+  "steps": [
+    { "goto": "/sent" },
+    {
+      "extract": {
+        "items": {
+          "css": "#sent li.sent-message",
+          "each": {
+            "id": { "get": "@data-id" },
+            "to": { "css": ".to" },
+            "cc": { "css": ".cc", "default": null },
+            "subject": { "css": ".subject" },
+            "sentAt": { "css": "time.sent-at", "get": "@datetime", "type": "date" }
+          }
+        }
+      },
+      "as": "sent"
+    }
+  ],
+  "returns": "sent",
+  "empty": { "selector": "#sent-empty" }
+}

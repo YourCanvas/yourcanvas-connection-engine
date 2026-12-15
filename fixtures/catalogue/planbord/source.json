@@ -1,0 +1,21 @@
+{
+  "id": "planbord",
+  "name": "Planbord (test site that signs in through another service)",
+  "category": "tools",
+  "settings": {
+    "type": "object",
+    "properties": {
+      "server": { "type": "string", "format": "url", "description": "The site's address, such as http://127.0.0.1:8080." },
+      "provider": { "type": "string", "format": "url", "description": "The address of the service the site signs in through." }
+    },
+    "required": ["server", "provider"],
+    "additionalProperties": false
+  },
+  "origins": ["{settings.server}"],
+  "loginOrigins": ["{settings.provider}"],
+  "operationOrigins": ["{settings.server}"],
+  "login": { "url": "{settings.server}/login" },
+  "account": { "page": "#account-email" },
+  "signedOut": "#sign-in",
+  "pacing": { "minIntervalMs": 0 }
+}

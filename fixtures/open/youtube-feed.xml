@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
+ <link rel="self" href="http://www.youtube.com/feeds/videos.xml?channel_id=UCBR8-60-B28hp2BmDPdntcQ"/>
+ <id>yt:channel:BR8-60-B28hp2BmDPdntcQ</id>
+ <yt:channelId>BR8-60-B28hp2BmDPdntcQ</yt:channelId>
+ <title>YouTube</title>
+ <link rel="alternate" href="https://www.youtube.com/channel/UCBR8-60-B28hp2BmDPdntcQ"/>
+ <author>
+  <name>YouTube</name>
+  <uri>https://www.youtube.com/channel/UCBR8-60-B28hp2BmDPdntcQ</uri>
+ </author>
+ <entry>
+  <id>yt:video:lMQ9JW-MGCk</id>
+  <yt:videoId>lMQ9JW-MGCk</yt:videoId>
+  <yt:channelId>UCBR8-60-B28hp2BmDPdntcQ</yt:channelId>
+  <title>Een kort filmpje over de winter</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/lMQ9JW-MGCk"/>
+  <author>
+   <name>YouTube</name>
+   <uri>https://www.youtube.com/channel/UCBR8-60-B28hp2BmDPdntcQ</uri>
+  </author>
+  <published>2026-12-06T02:00:20+00:00</published>
+  <updated>2026-12-06T05:52:42+00:00</updated>
+  <media:group>
+   <media:title>Een kort filmpje over de winter</media:title>
+   <media:content url="https://www.youtube.com/v/lMQ9JW-MGCk?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/lMQ9JW-MGCk/hqdefault.jpg" width="480" height="360"/>
+   <media:description></media:description>
+   <media:community>
+    <media:starRating count="889" average="5.00" min="1" max="5"/>
+    <media:statistics views="55091"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:SbZh4_yDEok</id>
+  <yt:videoId>SbZh4_yDEok</yt:videoId>
+  <yt:channelId>UCBR8-60-B28hp2BmDPdntcQ</yt:channelId>
+  <title>Achter de schermen bij een nieuwe clip</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/SbZh4_yDEok"/>
+  <author>
+   <name>YouTube</name>
+   <uri>https://www.youtube.com/channel/UCBR8-60-B28hp2BmDPdntcQ</uri>
+  </author>
+  <published>2026-12-05T23:00:22+00:00</published>
+  <updated>2026-12-05T23:22:22+00:00</updated>
+  <media:group>
+   <media:title>Achter de schermen bij een nieuwe clip</media:title>
+   <media:content url="https://www.youtube.com/v/SbZh4_yDEok?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/SbZh4_yDEok/hqdefault.jpg" width="480" height="360"/>
+   <media:description></media:description>
+   <media:community>
+    <media:starRating count="424" average="5.00" min="1" max="5"/>
+    <media:statistics views="11719"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:aUGLlqxVCSY</id>
+  <yt:videoId>aUGLlqxVCSY</yt:videoId>
+  <yt:channelId>UCBR8-60-B28hp2BmDPdntcQ</yt:channelId>
+  <title>Vijf uur live: de lancering van een game</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=aUGLlqxVCSY"/>
+  <author>
+   <name>YouTube</name>
+   <uri>https://www.youtube.com/channel/UCBR8-60-B28hp2BmDPdntcQ</uri>
+  </author>
+  <published>2026-12-04T19:05:13+00:00</published>
+  <updated>2026-12-04T23:24:04+00:00</updated>
+  <media:group>
+   <media:title>Vijf uur live: de lancering van een game</media:title>
+   <media:content url="https://www.youtube.com/v/aUGLlqxVCSY?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/aUGLlqxVCSY/hqdefault.jpg" width="480" height="360"/>
+   <media:description></media:description>
+   <media:community>
+    <media:starRating count="414" average="5.00" min="1" max="5"/>
+    <media:statistics views="29530"/>
+   </media:community>
+  </media:group>
+ </entry>
+</feed>

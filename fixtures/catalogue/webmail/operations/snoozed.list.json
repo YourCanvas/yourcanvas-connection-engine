@@ -1,0 +1,79 @@
+{
+  "id": "snoozed.list",
+  "title": "List snoozed",
+  "description": "Your snoozed messages: sender, subject and time received. They arrive in two batches.",
+  "effect": "read",
+  "input": {
+    "type": "object",
+    "properties": {},
+    "additionalProperties": false
+  },
+  "output": {
+    "type": "object",
+    "properties": {
+      "items": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "minLength": 1
+            },
+            "from": {
+              "type": "string"
+            },
+            "subject": {
+              "type": "string"
+            },
+            "receivedAt": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "id",
+            "from",
+            "subject",
+            "receivedAt"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "required": [
+      "items"
+    ],
+    "additionalProperties": false
+  },
+  "steps": [
+    {
+      "goto": "/snoozed"
+    },
+    {
+      "extract": {
+        "items": {
+          "css": "#snoozed li.snoozed",
+          "each": {
+            "id": {
+              "get": "@data-id"
+            },
+            "from": {
+              "css": ".from"
+            },
+            "subject": {
+              "css": ".subject"
+            },
+            "receivedAt": {
+              "css": "time.received",
+              "get": "@datetime",
+              "type": "date"
+            }
+          }
+        }
+      },
+      "as": "snoozed"
+    }
+  ],
+  "returns": "snoozed"
+}

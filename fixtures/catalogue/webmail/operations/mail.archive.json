@@ -1,0 +1,43 @@
+{
+  "id": "mail.archive",
+  "title": "Archive a mail",
+  "description": "Moves one mail from your inbox to the archive. It waits for your approval first. Name the mail by its id, and by its subject and sender exactly as inbox.list gives them: the engine checks those on the mail's page before it archives.",
+  "effect": "action",
+  "input": {
+    "type": "object",
+    "properties": {
+      "id": { "type": "string", "pattern": "^m-[0-9]+$", "description": "The mail's id, from inbox.list." },
+      "subject": { "type": "string", "minLength": 1, "description": "The mail's subject, from inbox.list." },
+      "from": { "type": "string", "minLength": 1, "description": "The mail's sender, from inbox.list." }
+    },
+    "required": ["id", "subject", "from"],
+    "additionalProperties": false
+  },
+  "output": {
+    "type": "object",
+    "properties": {
+      "id": { "type": "string", "minLength": 1 },
+      "subject": { "type": "string" }
+    },
+    "required": ["id", "subject"],
+    "additionalProperties": false
+  },
+  "steps": [
+    { "goto": "/message/{input.id}" },
+    { "wait": "#archive-form[action='/message/{input.id}/archive'] #archive" },
+    { "click": "#archive-form[action='/message/{input.id}/archive'] #archive", "acts": true },
+    { "wait": "#archived" },
+    {
+      "extract": {
+        "id": { "page": "#archived-id" },
+        "subject": { "page": "#archived .subject" }
+      },
+      "as": "receipt"
+    }
+  ],
+  "returns": "receipt",
+  "readBack": [
+    { "selector": "#message[data-id='{input.id}'] .subject", "input": "subject" },
+    { "selector": "#message[data-id='{input.id}'] .from", "input": "from" }
+  ]
+}

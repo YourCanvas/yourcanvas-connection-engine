@@ -1,0 +1,19 @@
+{
+  "id": "chat",
+  "name": "Test chat",
+  "category": "social",
+  "settings": {
+    "type": "object",
+    "properties": {
+      "server": { "type": "string", "format": "url", "description": "The chat's address, such as http://127.0.0.1:8080." }
+    },
+    "required": ["server"],
+    "additionalProperties": false
+  },
+  "origins": ["{settings.server}"],
+  "operationOrigins": ["{settings.server}"],
+  "login": { "url": "{settings.server}/" },
+  "account": { "page": "#account" },
+  "signedOut": "#login-form",
+  "pacing": { "minIntervalMs": 0 }
+}

@@ -1,0 +1,90 @@
+{
+  "id": "archive.list",
+  "title": "List the archive",
+  "description": "Older messages in your archive, newest first, page after page up to the limit: sender, subject and time received.",
+  "effect": "read",
+  "input": {
+    "type": "object",
+    "properties": {
+      "limit": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 500
+      }
+    },
+    "additionalProperties": false
+  },
+  "output": {
+    "type": "object",
+    "properties": {
+      "items": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "minLength": 1
+            },
+            "from": {
+              "type": "string"
+            },
+            "subject": {
+              "type": "string"
+            },
+            "receivedAt": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "id",
+            "from",
+            "subject",
+            "receivedAt"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "required": [
+      "items"
+    ],
+    "additionalProperties": false
+  },
+  "steps": [
+    {
+      "goto": "/archive"
+    },
+    {
+      "extract": {
+        "items": {
+          "css": "#archive li.archived",
+          "each": {
+            "id": {
+              "get": "@data-id"
+            },
+            "from": {
+              "css": ".from"
+            },
+            "subject": {
+              "css": ".subject"
+            },
+            "receivedAt": {
+              "css": "time.received",
+              "get": "@datetime",
+              "type": "date"
+            }
+          }
+        }
+      },
+      "as": "archive"
+    }
+  ],
+  "returns": "archive",
+  "limit": "{input.limit}",
+  "more": {
+    "next": "a#older",
+    "key": "id"
+  }
+}

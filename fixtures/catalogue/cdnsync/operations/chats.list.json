@@ -1,0 +1,28 @@
+{
+  "id": "chats.list",
+  "title": "List chats",
+  "description": "Your chats, by name.",
+  "effect": "read",
+  "input": { "type": "object", "properties": {}, "additionalProperties": false },
+  "output": {
+    "type": "object",
+    "properties": {
+      "items": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": { "name": { "type": "string", "minLength": 1 } },
+          "required": ["name"],
+          "additionalProperties": false
+        }
+      }
+    },
+    "required": ["items"],
+    "additionalProperties": false
+  },
+  "steps": [
+    { "goto": "/" },
+    { "extract": { "items": { "css": "#pane-side li.chat", "each": { "name": { "get": "text" } } } }, "as": "chats" }
+  ],
+  "returns": "chats"
+}

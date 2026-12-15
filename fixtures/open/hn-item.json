@@ -1,0 +1,1807 @@
+{
+ "author": "cbeuw",
+ "children": [
+  {
+   "author": "somewatson",
+   "children": [
+    {
+     "author": "lacedeconstruct",
+     "children": [
+      {
+       "author": "wesleywt",
+       "children": [
+        {
+         "author": "KingOfCoders",
+         "children": [],
+         "created_at": "2026-12-04T16:36:54.000Z",
+         "created_at_i": 1796402214,
+         "id": 50763124,
+         "options": [],
+         "parent_id": 50763099,
+         "points": null,
+         "story_id": 50762585,
+         "text": "Yes, like a mathematician trying a hundred ways forward to close a proof.",
+         "title": null,
+         "type": "comment",
+         "url": null
+        }
+       ],
+       "created_at": "2026-12-04T16:35:12.000Z",
+       "created_at_i": 1796402112,
+       "id": 50763099,
+       "options": [],
+       "parent_id": 50763006,
+       "points": null,
+       "story_id": 50762585,
+       "text": "Brute forcing if else might also be a good use case.",
+       "title": null,
+       "type": "comment",
+       "url": null
+      },
+      {
+       "author": "rootusrootus",
+       "children": [
+        {
+         "author": "cubefox",
+         "children": [
+          {
+           "author": "rootusrootus",
+           "children": [],
+           "created_at": "2026-12-04T16:57:42.000Z",
+           "created_at_i": 1796403462,
+           "id": 50763474,
+           "options": [],
+           "parent_id": 50763230,
+           "points": null,
+           "story_id": 50762585,
+           "text": "History is full of things that ended up being discovered independently at about the same time because all of the necessary components had become available.  Which isn&#x27;t exactly the same thing, but in my addled brain it rhymes.",
+           "title": null,
+           "type": "comment",
+           "url": null
+          },
+          {
+           "author": "gimlichgu",
+           "children": [],
+           "created_at": "2026-12-04T17:00:03.000Z",
+           "created_at_i": 1796403603,
+           "id": 50763515,
+           "options": [],
+           "parent_id": 50763230,
+           "points": null,
+           "story_id": 50762585,
+           "text": "y&#x27;all having an argument they already played out in 300Bc",
+           "title": null,
+           "type": "comment",
+           "url": null
+          }
+         ],
+         "created_at": "2026-12-04T16:42:14.000Z",
+         "created_at_i": 1796402534,
+         "id": 50763230,
+         "options": [],
+         "parent_id": 50763104,
+         "points": null,
+         "story_id": 50762585,
+         "text": "In this sense you could probably say of any human invention whatsoever that it was merely a rediscovery.",
+         "title": null,
+         "type": "comment",
+         "url": null
+        },
+        {
+         "author": "SoftTalker",
+         "children": [],
+         "created_at": "2026-12-04T17:03:21.000Z",
+         "created_at_i": 1796403801,
+         "id": 50763559,
+         "options": [],
+         "parent_id": 50763104,
+         "points": null,
+         "story_id": 50762585,
+         "text": "Not really rediscovery IMO. More like connecting the dots that nobody else had done before, because no single human can search as wide a space.",
+         "title": null,
+         "type": "comment",
+         "url": null
+        }
+       ],
+       "created_at": "2026-12-04T16:35:47.000Z",
+       "created_at_i": 1796402147,
+       "id": 50763104,
+       "options": [],
+       "parent_id": 50763006,
+       "points": null,
+       "story_id": 50762585,
+       "text": "That does not sound <i>that</i> farfetched.  Maybe the parts were there in different places and had not yet been brought together, and AI made that connection happen.  In a sense that could be a form of rediscovery.",
+       "title": null,
+       "type": "comment",
+       "url": null
+      },
+      {
+       "author": "tom_",
+       "children": [
+        {
+         "author": "monktastic1",
+         "children": [
+          {
+           "author": "gimlichgu",
+           "children": [],
+           "created_at": "2026-12-04T16:58:58.000Z",
+           "created_at_i": 1796403538,
+           "id": 50763498,
+           "options": [],
+           "parent_id": 50763199,
+           "points": null,
+           "story_id": 50762585,
+           "text": "But it often does happen that people go looking for mundane things and bring back unbelievable discoveries.",
+           "title": null,
+           "type": "comment",
+           "url": null
+          },
+          {
+           "author": "gruntled-worker",
+           "children": [],
+           "created_at": "2026-12-04T17:57:33.000Z",
+           "created_at_i": 1796407053,
+           "id": 50764385,
+           "options": [],
+           "parent_id": 50763199,
+           "points": null,
+           "story_id": 50762585,
+           "text": "Correct. The right term is &quot;prediction&quot;, which is equivalent to compression and intelligence. There&#x27;s so much stuff on the internet that if a LLM predicts something, someone might have posted it already. That&#x27;s why some people are deluding themselves by getting it backwards: thinking that the only reason a LLM can predict it is because it was in its corpus.",
+           "title": null,
+           "type": "comment",
+           "url": null
+          }
+         ],
+         "created_at": "2026-12-04T16:40:58.000Z",
+         "created_at_i": 1796402458,
+         "id": 50763199,
+         "options": [],
+         "parent_id": 50763109,
+         "points": null,
+         "story_id": 50762585,
+         "text": "People are using two different definitions of search here, and I&#x27;m surprised that people don&#x27;t recognize this. If I &quot;search&quot; for my car keys and turn up keys that had never been discovered before, I think we would all be pretty darn surprised.",
+         "title": null,
+         "type": "comment",
+         "url": null
+        }
+       ],
+       "created_at": "2026-12-04T16:35:55.000Z",
+       "created_at_i": 1796402155,
+       "id": 50763109,
+       "options": [],
+       "parent_id": 50763006,
+       "points": null,
+       "story_id": 50762585,
+       "text": "When you search, you might find something that hasn&#x27;t been discovered before.",
+       "title": null,
+       "type": "comment",
+       "url": null
+      },
+      {
+       "author": "KingOfCoders",
+       "children": [],
+       "created_at": "2026-12-04T16:36:27.000Z",
+       "created_at_i": 1796402187,
+       "id": 50763116,
+       "options": [],
+       "parent_id": 50763006,
+       "points": null,
+       "story_id": 50762585,
+       "text": "AI skeptics line: AI only discovered different areas and combined them in a new way.",
+       "title": null,
+       "type": "comment",
+       "url": null
+      },
+      {
+       "author": "twoCoffees",
+       "children": [],
+       "created_at": "2026-12-04T16:38:01.000Z",
+       "created_at_i": 1796402281,
+       "id": 50763140,
+       "options": [],
+       "parent_id": 50763006,
+       "points": null,
+       "story_id": 50762585,
+       "text": "Look, we should just think more broadly about search. With respect to math, the convex hull metaphor is quite fitting. But then in that metaphor, you have to understand that there might be quite many things in the current convex hull of our understanding that might seem quite novel to us. On the other hand, the fundamental operation of human intelligence seems to me that of abstraction, and abstraction is so tightly coupled to the notion of simplification that, sure the RH proof might be perfectly legitimate, but no human being would trudge such extremely tedious lines of reasoning like an AI, and that cognitive economy necessitates climbing ever higher platous of abstractions, eventually perhaps to the level that, what an AI might have seen far before us (simply because it can blow past far more convoluted and insane lines of reasoning compared to humans), only becomes legible to us at a level of abstraction where the conceptual arc length of the proof becomes traversable for a human mind, or a collective of human minds... I don&#x27;t know. High-dimensional convex hulls can still yield wildly crazy and unexpected behaviour and results.",
+       "title": null,
+       "type": "comment",
+       "url": null
+      },
+      {
+       "author": "ForHackernews",
+       "children": [],
+       "created_at": "2026-12-04T16:39:06.000Z",
+       "created_at_i": 1796402346,
+       "id": 50763157,
+       "options": [],
+       "parent_id": 50763006,
+       "points": null,
+       "story_id": 50762585,
+       "text": "Maybe lowkey yes? This article[0] by a number theorist explains that the Riemann proof appears to join together lots of existing bits of mathematics to produce a shocking result, but without breaking new theoretical ground in the way human mathematicians assumed would be necessary.<p>&gt; What, then, does the Alpöge–Claude proof look like? Alpöge’s announcement came not with a human-readable proof but only a Lean formalization: about 17 million lines of code. Within 24 hours, mathematicians had checked the code using proof-checking software—assuring its correctness—and, with the help of AI agents, began to turn it into human-readable mathematics. What has emerged from these efforts is that the proof builds none of the new infrastructure we thought necessary to reach Riemann. Instead, it takes an incredibly complicated tour through the infrastructure built to reach a hundred other mineral reserves, situated far from the destination, which somehow creates a wormhole to Riemann.<p>&gt; This is not theory-building in the usual sense. It is something much weirder and more alien. The best human mathematicians know how to painstakingly construct new definitions and conceptual frameworks to reach a goal. But no human brain, on its own, is capable of creating a wormhole requiring such a long and complex tour through existing infrastructure with no obvious connection to the goal. Yet I suspect that no current AI could have done this autonomously either. OpenAI appears to have thrown everything it could at every outstanding Millennium Prize Problem, using internal models that, by all indications, were at least as good as Anthropic’s. Alpöge’s brief note, while somewhat cryptic, suggests that he found a “new and shocking” proof of a famous theorem in a “toy setting” and built on this insight to guide Claude “to the right situation” for the proof of Riemann, involving higher-dimensional mathematical constructions—and oh, what a counterintuitive flash of genius that idea is! Claude then, in Alpöge’s words, “flew, and danced, and sparkled near that finish line.” Here, the intuition of a first-rate mathematician, exercised in conjunction with AI, may have enabled something that neither could have achieved independently.<p>[0] <a href=\"https:&#x2F;&#x2F;www.persuasion.community&#x2F;p&#x2F;i-am-a-mathematician-here-is-how\" rel=\"nofollow\">https:&#x2F;&#x2F;www.persuasion.community&#x2F;p&#x2F;i-am-a-mathematician-here...</a>",
+       "title": null,
+       "type": "comment",
+       "url": null
+      },
+      {
+       "author": "Enginerrrd",
+       "children": [
+        {
+         "author": "twoCoffees",
+         "children": [
+          {
+           "author": "Enginerrrd",
+           "children": [],
+           "created_at": "2026-12-04T16:48:50.000Z",
+           "created_at_i": 1796402930,
+           "id": 50763331,
+           "options": [],
+           "parent_id": 50763245,
+           "points": null,
+           "story_id": 50762585,
+           "text": "I think this is relevant, and I thank you for the link!  I just read the abstract, but one place I’m getting stuck though is this:  if we map the dataset to a point cloud in the embedding space, I would be very surprised if that region is actually convex.<p>I sort of expect it to be highly nonconvex because of the high dimensionality.  So, yes most things the LLM does are going to be outside the point cloud if you will, but are they really outside the convex region of that “point cloud”?<p>This is closely connected enough that I need to read the whole paper, because it’s very interesting.<p>All that said, the volume of the dataset is probably close to zero compared to the convex hull, so there might be a LOT of novelty within that convex region.",
+           "title": null,
+           "type": "comment",
+           "url": null
+          }
+         ],
+         "created_at": "2026-12-04T16:43:05.000Z",
+         "created_at_i": 1796402585,
+         "id": 50763245,
+         "options": [],
+         "parent_id": 50763229,
+         "points": null,
+         "story_id": 50762585,
+         "text": "Literally just found this. Might be relevant.<p><a href=\"https:&#x2F;&#x2F;arxiv.org&#x2F;abs&#x2F;2110.09485\" rel=\"nofollow\">https:&#x2F;&#x2F;arxiv.org&#x2F;abs&#x2F;2110.09485</a>",
+         "title": null,
+         "type": "comment",
+         "url": null
+        }
+       ],
+       "created_at": "2026-12-04T16:42:13.000Z",
+       "created_at_i": 1796402533,
+       "id": 50763229,
+       "options": [],
+       "parent_id": 50763006,
+       "points": null,
+       "story_id": 50762585,
+       "text": "I think LLMs really are sort of a search, but they’re able to search the whole space of interpolation between concepts in the embedding space.  That’s ENORMOUSLY useful for producing novel results, and many career phDs live in that space.<p>Every once in a while a very rare human comes along to push the boundary of knowledge within a particular domain.   That sort of creates new space to explore by interpolating between the boundary.<p>I think of it as exploration of the convex region along this boundary of knowledge.   When a new result comes along, it creates a localized non-convex region to explore by connecting to other ideas.   LLMs have superhuman ability to explore this space, filling in the convex region.<p>I don’t know if LLMs on their own can actually push the boundary outside the convex region though.",
+       "title": null,
+       "type": "comment",
+       "url": null
+      }
+     ],
+     "created_at": "2026-12-04T16:29:49.000Z",
+     "created_at_i": 1796401789,
+     "id": 50763006,
+     "options": [],
+     "parent_id": 50762914,
+     "points": null,
+     "story_id": 50762585,
+     "text": "Yes it rediscovered the riemann hypothesis proof",
+     "title": null,
+     "type": "comment",
+     "url": null
+    },
+    {
+     "author": "IanCal",
+     "children": [],
+     "created_at": "2026-12-04T16:42:36.000Z",
+     "created_at_i": 1796402556,
+     "id": 50763236,
+     "options": [],
+     "parent_id": 50762914,
+     "points": null,
+     "story_id": 50762585,
+     "text": "I can&#x27;t map what I see to search very well, it&#x27;s a very convoluted path between the two.<p>Also, unless this was published somewhere, search doesn&#x27;t help with rediscovery.",
+     "title": null,
+     "type": "comment",
+     "url": null
+    },
+    {
+     "author": "redox99",
+     "children": [],
+     "created_at": "2026-12-04T19:15:36.000Z",
+     "created_at_i": 1796411736,
+     "id": 50765463,
+     "options": [],
+     "parent_id": 50762914,
+     "points": null,
+     "story_id": 50762585,
+     "text": "Crazy that some people are still in denial.",
+     "title": null,
+     "type": "comment",
+     "url": null
+    }
+   ],
+   "created_at": "2026-12-04T16:23:49.000Z",
+   "created_at_i": 1796401429,
+   "id": 50762914,
+   "options": [],
+   "parent_id": 50762585,
+   "points": null,
+   "story_id": 50762585,
+   "text": "My mental model of an LLM is search.<p>Rediscovery fits quite well in that mental model.",
+   "title": null,
+   "type": "comment",
+   "url": null
+  },
+  {
+   "author": "ysleepy",
+   "children": [
+    {
+     "author": "iSloth",
+     "children": [
+      {
+       "author": "pizzafeelsright",
+       "children": [],
+       "created_at": "2026-12-04T16:32:52.000Z",
+       "created_at_i": 1796401972,
+       "id": 50763065,
+       "options": [],
+       "parent_id": 50763028,
+       "points": null,
+       "story_id": 50762585,
+       "text": "Shifty is ROT25",
+       "title": null,
+       "type": "comment",
+       "url": null
+      }
+     ],
+     "created_at": "2026-12-04T16:30:52.000Z",
+     "created_at_i": 1796401852,
+     "id": 50763028,
+     "options": [],
+     "parent_id": 50762994,
+     "points": null,
+     "story_id": 50762585,
+     "text": "Shifty is literally their job description",
+     "title": null,
+     "type": "comment",
+     "url": null
+    },
+    {
+     "author": "tptacek",
+     "children": [
+      {
+       "author": "gimlichgu",
+       "children": [
+        {
+         "author": "cowlevel",
+         "children": [
+          {
+           "author": "tptacek",
+           "children": [],
+           "created_at": "2026-12-04T19:15:14.000Z",
+           "created_at_i": 1796411714,
+           "id": 50765456,
+           "options": [],
+           "parent_id": 50764563,
+           "points": null,
+           "story_id": 50762585,
+           "text": "This is what people are up against trying to understand this: an army of message board commenters who believe NSA threatened or bribed IETF directors. You can&#x27;t know anything at all about how IETF operates and what a &quot;director&quot; is and believe this, but that doesn&#x27;t matter, because most people don&#x27;t ever have any real interactions with IETF, so how should they know better?",
+           "title": null,
+           "type": "comment",
+           "url": null
+          }
+         ],
+         "created_at": "2026-12-04T18:10:31.000Z",
+         "created_at_i": 1796407831,
+         "id": 50764563,
+         "options": [],
+         "parent_id": 50763274,
+         "points": null,
+         "story_id": 50762585,
+         "text": "NSA (probably) bribed or threatened IETF directors to bypass IETF process and get non-hybrid added to TLS 1.3. Bernstein wrote about this.",
+         "title": null,
+         "type": "comment",
+         "url": null
+        }
+       ],
+       "created_at": "2026-12-04T16:44:45.000Z",
+       "created_at_i": 1796402685,
+       "id": 50763274,
+       "options": [],
+       "parent_id": 50763071,
+       "points": null,
+       "story_id": 50762585,
+       "text": "100% agree, there is no anti hybrid push, not by anyone... these cosmpiracy theorists and nutjobs need to get a grip, no one is trying to get people to use non-hybrid crypto, that&#x27;s just delusional",
+       "title": null,
+       "type": "comment",
+       "url": null
+      }
+     ],
+     "created_at": "2026-12-04T16:33:22.000Z",
+     "created_at_i": 1796402002,
+     "id": 50763071,
+     "options": [],
+     "parent_id": 50762994,
+     "points": null,
+     "story_id": 50762585,
+     "text": "There is no &quot;anti-hybrid push&quot;. NSA believes hybrids to be silly and pointless, and NSA is the source of authority for USG IT. The USG is one of the largest IT shops in the world. The &quot;push&quot; was for a code point that allows USG IT to use non-hybrid MLKEM. Virtually everyone else is using hybrids.<p>Note that the current advisory makes adverse inferences about this <i>even more</i> complicated and implausible! If it&#x27;s an attack NSA already knows about, or now knows applies to sub-192-bit curves, then hybrids don&#x27;t cause any problems for them as attackers.",
+     "title": null,
+     "type": "comment",
+     "url": null
+    },
+    {
+     "author": "dimator",
+     "children": [
+      {
+       "author": "tptacek",
+       "children": [
+        {
+         "author": "Hypomixolydian",
+         "children": [
+          {
+           "author": "nemo",
+           "children": [
+            {
+             "author": "Hypomixolydian",
+             "children": [
+              {
+               "author": "nemo",
+               "children": [
+                {
+                 "author": "Hypomixolydian",
+                 "children": [
+                  {
+                   "author": "tptacek",
+                   "children": [
+                    {
+                     "author": "Hypomixolydian",
+                     "children": [
+                      {
+                       "author": "tptacek",
+                       "children": [
+                        {
+                         "author": "Hypomixolydian",
+                         "children": [
+                          {
+                           "author": "tptacek",
+                           "children": [
+                            {
+                             "author": "Hypomixolydian",
+                             "children": [
+                              {
+                               "author": "tptacek",
+                               "children": [],
+                               "created_at": "2026-12-05T00:11:10.000Z",
+                               "created_at_i": 1796429470,
+                               "id": 50768656,
+                               "options": [],
+                               "parent_id": 50768638,
+                               "points": null,
+                               "story_id": 50762585,
+                               "text": "I did. A version of it was submitted to Usenix WOOT the year I co-chaired. I&#x27;ve also mentioned it on HN a dozen or so times. So, you read the Menezes&#x2F;Koblitz paper and came away thinking a timestamp was sufficient flexibility to specify a backdoor curve? The whole paper is about how implausible that is with a much more flexible seed space.",
+                               "title": null,
+                               "type": "comment",
+                               "url": null
+                              }
+                             ],
+                             "created_at": "2026-12-05T00:08:14.000Z",
+                             "created_at_i": 1796429294,
+                             "id": 50768638,
+                             "options": [],
+                             "parent_id": 50768459,
+                             "points": null,
+                             "story_id": 50762585,
+                             "text": "Yes. Did you read BADA55 paper?<p>&quot;How to manipulate curve standards: a white paper for the black hat&quot; - recommended:\n<a href=\"http:&#x2F;&#x2F;safecurves.cr.yp.to&#x2F;bada55&#x2F;bada55-20140722.pdf\" rel=\"nofollow\">http:&#x2F;&#x2F;safecurves.cr.yp.to&#x2F;bada55&#x2F;bada55-20140722.pdf</a>",
+                             "title": null,
+                             "type": "comment",
+                             "url": null
+                            }
+                           ],
+                           "created_at": "2026-12-04T23:44:23.000Z",
+                           "created_at_i": 1796427863,
+                           "id": 50768459,
+                           "options": [],
+                           "parent_id": 50768013,
+                           "points": null,
+                           "story_id": 50762585,
+                           "text": "Did you read the Riddle Wrapped In An Enigma paper?",
+                           "title": null,
+                           "type": "comment",
+                           "url": null
+                          },
+                          {
+                           "author": "nemo",
+                           "children": [
+                            {
+                             "author": "tptacek",
+                             "children": [],
+                             "created_at": "2026-12-05T03:26:53.000Z",
+                             "created_at_i": 1796441213,
+                             "id": 50769898,
+                             "options": [],
+                             "parent_id": 50768551,
+                             "points": null,
+                             "story_id": 50762585,
+                             "text": "(My only correction to this is that I&#x27;m not a cryptographer; just a vulnerability researcher with an interest in cryptography vulnerabilities. Both my podcast cohosts are cryptographers, though.)",
+                             "title": null,
+                             "type": "comment",
+                             "url": null
+                            },
+                            {
+                             "author": "Hypomixolydian",
+                             "children": [],
+                             "created_at": "2026-12-05T10:06:45.000Z",
+                             "created_at_i": 1796465205,
+                             "id": 50771988,
+                             "options": [],
+                             "parent_id": 50768551,
+                             "points": null,
+                             "story_id": 50762585,
+                             "text": "&gt; Once S = SHA1(preimage) is published in the spec, anyone evaluating the curve has the exact same information the NSA does.<p>DES S-Boxes (immune to differential cryptanalysis, then known only to NSA) were also public and nobody knew why they have specific form. So public != understandable for anyone.<p>Right now also nobody really knows why exactly we are alerted to drop the ECCs and run for life in general direction of PQC (all public info is vague and general - no single relevant paper produced). Of course we had decades of intense algebraic cryptanalysis, too to potentially answer this riddle (wrapped in enigma).",
+                             "title": null,
+                             "type": "comment",
+                             "url": null
+                            }
+                           ],
+                           "created_at": "2026-12-04T23:55:34.000Z",
+                           "created_at_i": 1796428534,
+                           "id": 50768551,
+                           "options": [],
+                           "parent_id": 50768013,
+                           "points": null,
+                           "story_id": 50762585,
+                           "text": "The person you&#x27;re replying to is a real cryptographer who does security work there and knows their cryptanalysis pretty well (they have lots of cryptographers on their podcast, it&#x27;s great), while I&#x27;m an applied cryptographer at a FAANG working on services that handle billions of transactions a day across lots of domains (and I used to work with Ryan Sleevi for a while). I&#x27;m not saying that to make an argument from authority, just that we both have skin in the game and take these exact threat models very seriously.<p>What you&#x27;re describing is a seed-grinding attack (the BADA55 argument). Unlike Dual_EC_DRBG where knowing the discrete log between points P and Q acts as a direct mathematical trapdoor, knowing the pre-image of a curve seed doesn&#x27;t create any secret state. Once S = SHA1(preimage) is published in the spec, anyone evaluating the curve has the exact same information the NSA does.<p>Your while loop would only work if there existed a massive, dense class of weak prime-order curves (e.g., 1 in 2^30 curves having a secret discrete-log shortcut) that you could realistically stumble into just by grinding timestamps. After decades of intense algebraic cryptanalysis, no dense weak-curve class like that has ever been found for random prime curves. The math simply doesn&#x27;t support it as a real-world attack.<p>It&#x27;s worth learning more about how the NSA&#x27;s Cybersecurity Directorate (CSD) operates, the NSA isn&#x27;t just tasked with SIGINT. The CSD is the defensive wing of the NSA, they deal with cryptographic standards, and threat-intelligence sharing missions. That&#x27;s where the push for adopting ML-KEM is coming from and they&#x27;re planning to go all in on it for all Federal security. Seems unlikely they know of a threat to the math.",
+                           "title": null,
+                           "type": "comment",
+                           "url": null
+                          }
+                         ],
+                         "created_at": "2026-12-04T22:50:20.000Z",
+                         "created_at_i": 1796424620,
+                         "id": 50768013,
+                         "options": [],
+                         "parent_id": 50767408,
+                         "points": null,
+                         "story_id": 50762585,
+                         "text": "Let me repeat again, slower: from multiple possible timestamps only some were selected. Or, in other words:<p>while (!NSA_can_break_it(ecc_curve_from_values(hash(timestamp)))) {\n    timestamp = next_timestamp();\n}<p>So it is very easy to use &quot;explainable&quot; &quot;innocent&quot; values and still have the output backdoored.",
+                         "title": null,
+                         "type": "comment",
+                         "url": null
+                        }
+                       ],
+                       "created_at": "2026-12-04T21:51:42.000Z",
+                       "created_at_i": 1796421102,
+                       "id": 50767408,
+                       "options": [],
+                       "parent_id": 50766389,
+                       "points": null,
+                       "story_id": 50762585,
+                       "text": "It&#x27;s a timestamp. Yes, you&#x27;re right, the NSA must have backdoored <i>time</i>.",
+                       "title": null,
+                       "type": "comment",
+                       "url": null
+                      }
+                     ],
+                     "created_at": "2026-12-04T20:30:48.000Z",
+                     "created_at_i": 1796416248,
+                     "id": 50766389,
+                     "options": [],
+                     "parent_id": 50766286,
+                     "points": null,
+                     "story_id": 50762585,
+                     "text": "&gt; Steve Weis found the fucking seeds. It’s been decisively resolved.<p>No. The only thing &quot;resolved&quot; are the seeds. Nothing explains why these seeds were selected from all possible values. Also: <a href=\"http:&#x2F;&#x2F;safecurves.cr.yp.to&#x2F;bada55.html\" rel=\"nofollow\">http:&#x2F;&#x2F;safecurves.cr.yp.to&#x2F;bada55.html</a>",
+                     "title": null,
+                     "type": "comment",
+                     "url": null
+                    },
+                    {
+                     "author": "Hypomixolydian",
+                     "children": [],
+                     "created_at": "2026-12-04T21:01:07.000Z",
+                     "created_at_i": 1796418067,
+                     "id": 50766792,
+                     "options": [],
+                     "parent_id": 50766286,
+                     "points": null,
+                     "story_id": 50762585,
+                     "text": "&gt; The “Riddle Wrapped In An Enigma” paper is about the opposite thing: why there almost certainly can’t be a back door in the p-curve seeds.<p>I am not talking about nicely packaged &quot;here is what you should think about this situation&quot; paper. I am talking about the situation itself: NSA doing U-turn about the same crypto they pushed so hard.",
+                     "title": null,
+                     "type": "comment",
+                     "url": null
+                    }
+                   ],
+                   "created_at": "2026-12-04T20:22:32.000Z",
+                   "created_at_i": 1796415752,
+                   "id": 50766286,
+                   "options": [],
+                   "parent_id": 50766142,
+                   "points": null,
+                   "story_id": 50762585,
+                   "text": "The “Riddle Wrapped In An Enigma” paper is about the opposite thing: why there almost certainly can’t be a back door in the p-curve seeds. But also: <i>Steve Weis found the fucking seeds</i>. It’s been decisively resolved.",
+                   "title": null,
+                   "type": "comment",
+                   "url": null
+                  }
+                 ],
+                 "created_at": "2026-12-04T20:09:16.000Z",
+                 "created_at_i": 1796414956,
+                 "id": 50766142,
+                 "options": [],
+                 "parent_id": 50765729,
+                 "points": null,
+                 "story_id": 50762585,
+                 "text": "Symmetric primitives competitions ran by US Gov adjacents look OK (AES, SHA3...). But asymmetric ones always have weird smell around them - first example is &quot;riddle wrapped in enigma&quot; case (looks like ECC backdoor math or at least attack shortcut discovered by US adversary, so NSA lost NOBUS and had to act?) and of course the newest very bad smelling IETF shenanigans: <a href=\"http:&#x2F;&#x2F;blog.cr.yp.to&#x2F;20260702-standard.html\" rel=\"nofollow\">http:&#x2F;&#x2F;blog.cr.yp.to&#x2F;20260702-standard.html</a> - I would call this NSA-ran project, judging by the trusted personnel assigned to vote: <a href=\"http:&#x2F;&#x2F;blog.cr.yp.to&#x2F;20260814-update.html\" rel=\"nofollow\">http:&#x2F;&#x2F;blog.cr.yp.to&#x2F;20260814-update.html</a> ...",
+                 "title": null,
+                 "type": "comment",
+                 "url": null
+                }
+               ],
+               "created_at": "2026-12-04T19:35:08.000Z",
+               "created_at_i": 1796412908,
+               "id": 50765729,
+               "options": [],
+               "parent_id": 50765214,
+               "points": null,
+               "story_id": 50762585,
+               "text": "In this new world of AI driven math and research, what we&#x27;re seeing is that lattices are holding up quite well under some very intense cryptanalysis unlike what humanity&#x27;s been capable of before, while some scary things are being said about EC-256 (and other 256 bit curves). Meanwhile progress on quantum computers on error correction and scaling qbits is moving faster than expected which leaves RSA and EC vulnerable again. You might be afraid of lattices for some imagined secret the NSA has, but that&#x27;s a conspiracy theory, so far the math has been solid and, really, the NSA aren&#x27;t the ones who ran the NIST challenge that picked this algo, you have to do a lot of fuzzy imagining of things to justify the NSA as a boogeyman on topics that when investigated with some care and evidence fall apart quickly. I watched the NIST challenge with some interest, personally, since I&#x27;m an applied cryptographer at my day job.",
+               "title": null,
+               "type": "comment",
+               "url": null
+              }
+             ],
+             "created_at": "2026-12-04T18:57:49.000Z",
+             "created_at_i": 1796410669,
+             "id": 50765214,
+             "options": [],
+             "parent_id": 50763430,
+             "points": null,
+             "story_id": 50762585,
+             "text": "There is no need to hide anything, if the math involved is breakable from the beginning and NSA thinks that they have &quot;NOBUS&quot;. &quot;Pick a key, any key&quot;.",
+             "title": null,
+             "type": "comment",
+             "url": null
+            }
+           ],
+           "created_at": "2026-12-04T16:55:07.000Z",
+           "created_at_i": 1796403307,
+           "id": 50763430,
+           "options": [],
+           "parent_id": 50763338,
+           "points": null,
+           "story_id": 50762585,
+           "text": "There&#x27;s a good article here I&#x27;d recommend you take a look at which goes over the math involved, there&#x27;s literally nowhere to hide a backdoor, the parameters were designed to be very small and simple to check, all nothing-up-my-sleeves numbers, and there&#x27;s not enough space in them to hide anything:\n<a href=\"https:&#x2F;&#x2F;keymaterial.net&#x2F;2025&#x2F;11&#x2F;27&#x2F;ml-kem-mythbusting&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;keymaterial.net&#x2F;2025&#x2F;11&#x2F;27&#x2F;ml-kem-mythbusting&#x2F;</a>",
+           "title": null,
+           "type": "comment",
+           "url": null
+          },
+          {
+           "author": "tptacek",
+           "children": [
+            {
+             "author": "Hypomixolydian",
+             "children": [
+              {
+               "author": "tptacek",
+               "children": [],
+               "created_at": "2026-12-04T17:25:06.000Z",
+               "created_at_i": 1796405106,
+               "id": 50763878,
+               "options": [],
+               "parent_id": 50763578,
+               "points": null,
+               "story_id": 50762585,
+               "text": "This totally different argument is also false, but it doesn&#x27;t matter because it&#x27;s unrelated to the argument I responded to.",
+               "title": null,
+               "type": "comment",
+               "url": null
+              }
+             ],
+             "created_at": "2026-12-04T17:04:31.000Z",
+             "created_at_i": 1796403871,
+             "id": 50763578,
+             "options": [],
+             "parent_id": 50763475,
+             "points": null,
+             "story_id": 50762585,
+             "text": "Not every submission is pushed in ugly way by NSA assault group in IETF, what djb described in gory details.",
+             "title": null,
+             "type": "comment",
+             "url": null
+            }
+           ],
+           "created_at": "2026-12-04T16:57:43.000Z",
+           "created_at_i": 1796403463,
+           "id": 50763475,
+           "options": [],
+           "parent_id": 50763338,
+           "points": null,
+           "story_id": 50762585,
+           "text": "This non-falsifiable argument applies equally to any PQC construction submitted at the NIST PQC competition.",
+           "title": null,
+           "type": "comment",
+           "url": null
+          }
+         ],
+         "created_at": "2026-12-04T16:49:12.000Z",
+         "created_at_i": 1796402952,
+         "id": 50763338,
+         "options": [],
+         "parent_id": 50763102,
+         "points": null,
+         "story_id": 50762585,
+         "text": "Origin is not important - the possible weakness, known to NSA is.\nAfter WW2 Enigma was sold by US and UK to various developing countries, so they could still reap from success of Ultra project [1]. And Enigma was a German design...<p>[1] Friedrich Bauer, Decrypted Secrets 4th Edition, ch. 7.3.9",
+         "title": null,
+         "type": "comment",
+         "url": null
+        }
+       ],
+       "created_at": "2026-12-04T16:35:26.000Z",
+       "created_at_i": 1796402126,
+       "id": 50763102,
+       "options": [],
+       "parent_id": 50763097,
+       "points": null,
+       "story_id": 50762585,
+       "text": "NSA did not design MLKEM. European cryptographers did.",
+       "title": null,
+       "type": "comment",
+       "url": null
+      },
+      {
+       "author": "rileymat2",
+       "children": [],
+       "created_at": "2026-12-04T16:41:23.000Z",
+       "created_at_i": 1796402483,
+       "id": 50763215,
+       "options": [],
+       "parent_id": 50763097,
+       "points": null,
+       "story_id": 50762585,
+       "text": "We are in weird conspiracy land, which is a problem because it is well-documented fact, not conspiracy, that they have tried to do exactly that.  When you lose trust it breeds conspiracy.",
+       "title": null,
+       "type": "comment",
+       "url": null
+      },
+      {
+       "author": "the_cosmos",
+       "children": [],
+       "created_at": "2026-12-04T16:44:41.000Z",
+       "created_at_i": 1796402681,
+       "id": 50763268,
+       "options": [],
+       "parent_id": 50763097,
+       "points": null,
+       "story_id": 50762585,
+       "text": "It&#x27;s been successful in the past. <a href=\"https:&#x2F;&#x2F;en.wikipedia.org&#x2F;wiki&#x2F;Operation_Rubicon\" rel=\"nofollow\">https:&#x2F;&#x2F;en.wikipedia.org&#x2F;wiki&#x2F;Operation_Rubicon</a>",
+       "title": null,
+       "type": "comment",
+       "url": null
+      }
+     ],
+     "created_at": "2026-12-04T16:35:07.000Z",
+     "created_at_i": 1796402107,
+     "id": 50763097,
+     "options": [],
+     "parent_id": 50762994,
+     "points": null,
+     "story_id": 50762585,
+     "text": "If backdoors are introduced by design, why in the world does NSA think that other countries and their armies of crypto PhDs won&#x27;t find them too? There must be some reasoning to what NSA is doing, but I don&#x27;t understand it.",
+     "title": null,
+     "type": "comment",
+     "url": null
+    }
+   ],
+   "created_at": "2026-12-04T16:29:08.000Z",
+   "created_at_i": 1796401748,
+   "id": 50762994,
+   "options": [],
+   "parent_id": 50762585,
+   "points": null,
+   "story_id": 50762585,
+   "text": "I had the same thought in the context of the anti-hybrid push by nist&#x2F;nsa combined with the current doubt abiut 256bit curves.<p>They&#x27;re always shfity. Either pushing backdoored crypto or protecting some kind of advantage. Instead of actually working with the open community.",
+   "title": null,
+   "type": "comment",
+   "url": null
+  },
+  {
+   "author": "tptacek",
+   "children": [
+    {
+     "author": "bflesch",
+     "children": [
+      {
+       "author": "tptacek",
+       "children": [],
+       "created_at": "2026-12-04T16:39:35.000Z",
+       "created_at_i": 1796402375,
+       "id": 50763166,
+       "options": [],
+       "parent_id": 50763120,
+       "points": null,
+       "story_id": 50762585,
+       "text": "No. People think this because the Wikipedia page mentions it (specifically about cryptography), but I think 51% of Wikipedians are just wrong about this. There&#x27;s documentary evidence that NSA <i>wants</i> &quot;born secret&quot; extended that way, and has failed to achieve it.",
+       "title": null,
+       "type": "comment",
+       "url": null
+      },
+      {
+       "author": "pureagave",
+       "children": [],
+       "created_at": "2026-12-04T16:40:07.000Z",
+       "created_at_i": 1796402407,
+       "id": 50763183,
+       "options": [],
+       "parent_id": 50763120,
+       "points": null,
+       "story_id": 50762585,
+       "text": "Not at all.  If the launch system used an easy to pick pad lock and someone posted how to pick the lock on Youtube it&#x27;s totally legal.  Trying to keep vulnerabilities secret means that they don&#x27;t get fixed and the bad guys can still figure it out.",
+       "title": null,
+       "type": "comment",
+       "url": null
+      },
+      {
+       "author": "_verandaguy",
+       "children": [],
+       "created_at": "2026-12-04T16:53:39.000Z",
+       "created_at_i": 1796403219,
+       "id": 50763405,
+       "options": [],
+       "parent_id": 50763120,
+       "points": null,
+       "story_id": 50762585,
+       "text": "If hollywood&#x27;s to be believed (and in particular, if the US has used and continues to use a mechanism like the <i>biscuits</i> used for authenticating EAMs in Crimson Tide), much of the nuclear chain of command uses one-time pad encryption for launch orders.<p>Of course, that&#x27;s just hollywood at the end of the day, though maybe they hired a good consultant. A few other movies have used a similar mechanism, though that could either be a trend based on actual unclassified information, or just taking creative license from Crimson Tide.",
+       "title": null,
+       "type": "comment",
+       "url": null
+      }
+     ],
+     "created_at": "2026-12-04T16:36:39.000Z",
+     "created_at_i": 1796402199,
+     "id": 50763120,
+     "options": [],
+     "parent_id": 50763052,
+     "points": null,
+     "story_id": 50762585,
+     "text": "If the crypto is used in nuclear launch systems, wouldn&#x27;t that be covered?",
+     "title": null,
+     "type": "comment",
+     "url": null
+    },
+    {
+     "author": "tgv",
+     "children": [
+      {
+       "author": "gimlichgu",
+       "children": [],
+       "created_at": "2026-12-04T16:40:41.000Z",
+       "created_at_i": 1796402441,
+       "id": 50763194,
+       "options": [],
+       "parent_id": 50763127,
+       "points": null,
+       "story_id": 50762585,
+       "text": "No that doesn&#x27;t exist and that doesn&#x27;t happen",
+       "title": null,
+       "type": "comment",
+       "url": null
+      },
+      {
+       "author": "tptacek",
+       "children": [
+        {
+         "author": "CamperBob2",
+         "children": [
+          {
+           "author": "mikeyouse",
+           "children": [
+            {
+             "author": "spolitry",
+             "children": [],
+             "created_at": "2026-12-05T15:28:39.000Z",
+             "created_at_i": 1796484519,
+             "id": 50774481,
+             "options": [],
+             "parent_id": 50763797,
+             "points": null,
+             "story_id": 50762585,
+             "text": "Is that an argument for or against? It proves that NSA oversteps its authority and makes government-backed censorship demands and restrictions.",
+             "title": null,
+             "type": "comment",
+             "url": null
+            }
+           ],
+           "created_at": "2026-12-04T17:20:02.000Z",
+           "created_at_i": 1796404802,
+           "id": 50763797,
+           "options": [],
+           "parent_id": 50763573,
+           "points": null,
+           "story_id": 50762585,
+           "text": "It&#x27;s the most comprehensive government response to the NSA trying to classify early crypto..  established that the NSA had zero legal authority to try and censor or restrict private sector research and that they were abusing secrecy orders.",
+           "title": null,
+           "type": "comment",
+           "url": null
+          }
+         ],
+         "created_at": "2026-12-04T17:04:04.000Z",
+         "created_at_i": 1796403844,
+         "id": 50763573,
+         "options": [],
+         "parent_id": 50763196,
+         "points": null,
+         "story_id": 50762585,
+         "text": "Is a single link to a 185 MB .pdf really a good response to the point raised?",
+         "title": null,
+         "type": "comment",
+         "url": null
+        }
+       ],
+       "created_at": "2026-12-04T16:40:51.000Z",
+       "created_at_i": 1796402451,
+       "id": 50763196,
+       "options": [],
+       "parent_id": 50763127,
+       "points": null,
+       "story_id": 50762585,
+       "text": "<a href=\"https:&#x2F;&#x2F;www.govinfo.gov&#x2F;content&#x2F;pkg&#x2F;SERIALSET-13382_00_00-057-1540-0000&#x2F;pdf&#x2F;SERIALSET-13382_00_00-057-1540-0000.pdf\" rel=\"nofollow\">https:&#x2F;&#x2F;www.govinfo.gov&#x2F;content&#x2F;pkg&#x2F;SERIALSET-13382_00_00-05...</a>",
+       "title": null,
+       "type": "comment",
+       "url": null
+      },
+      {
+       "author": "showerst",
+       "children": [],
+       "created_at": "2026-12-04T16:41:01.000Z",
+       "created_at_i": 1796402461,
+       "id": 50763201,
+       "options": [],
+       "parent_id": 50763127,
+       "points": null,
+       "story_id": 50762585,
+       "text": "It&#x27;s a little subtle but gag orders and NSL pretain to the existence of government investigations, not &#x27;facts&#x27; like cryptosystems.<p>So the feds can subpoena you in an investigation and then bar you from disclosing that, but they can&#x27;t (generally) bar you from talking about your new cold fusion discovery unless that was part of a national security investigation.",
+       "title": null,
+       "type": "comment",
+       "url": null
+      }
+     ],
+     "created_at": "2026-12-04T16:37:23.000Z",
+     "created_at_i": 1796402243,
+     "id": 50763127,
+     "options": [],
+     "parent_id": 50763052,
+     "points": null,
+     "story_id": 50762585,
+     "text": "Wikipedia seems to disagree: <a href=\"https:&#x2F;&#x2F;en.wikipedia.org&#x2F;wiki&#x2F;Gag_order#United_States\" rel=\"nofollow\">https:&#x2F;&#x2F;en.wikipedia.org&#x2F;wiki&#x2F;Gag_order#United_States</a>. Guantanamo Bay, anyone?",
+     "title": null,
+     "type": "comment",
+     "url": null
+    },
+    {
+     "author": "showerst",
+     "children": [
+      {
+       "author": "tptacek",
+       "children": [
+        {
+         "author": "showerst",
+         "children": [
+          {
+           "author": "tptacek",
+           "children": [
+            {
+             "author": "coredog64",
+             "children": [],
+             "created_at": "2026-12-04T16:53:55.000Z",
+             "created_at_i": 1796403235,
+             "id": 50763411,
+             "options": [],
+             "parent_id": 50763260,
+             "points": null,
+             "story_id": 50762585,
+             "text": "US Government official:  Mind if I screen share?<p><i>Throws up a realtime view from a Predator of Dario&#x27;s house</i><p>If these are truly existential issues, I would imagine there are plenty of folks who won&#x27;t be constrained by legality.",
+             "title": null,
+             "type": "comment",
+             "url": null
+            },
+            {
+             "author": "showerst",
+             "children": [
+              {
+               "author": "akerl_",
+               "children": [],
+               "created_at": "2026-12-04T20:41:31.000Z",
+               "created_at_i": 1796416891,
+               "id": 50766550,
+               "options": [],
+               "parent_id": 50763495,
+               "points": null,
+               "story_id": 50762585,
+               "text": "The agreement you’re describing is a civil agreement and breaking it would land you in civil court, not criminal court.",
+               "title": null,
+               "type": "comment",
+               "url": null
+              }
+             ],
+             "created_at": "2026-12-04T16:58:41.000Z",
+             "created_at_i": 1796403521,
+             "id": 50763495,
+             "options": [],
+             "parent_id": 50763260,
+             "points": null,
+             "story_id": 50762585,
+             "text": "If I start up &quot;Tim&#x27;s 1980s chemical weapons disposal research inc.&quot; and get a government contract that says &quot;All your research products around the chemical breakdown of anthrax has to pass classification review before you publish it or make it available to others&quot; then now I have legal exposure that goes beyond commercial, I can go to jail for publishing. This _even_ applies to classified things I find that I didn&#x27;t know at the time were classified, that&#x27;s one of the points of the review.<p>You know a lot more about crypto research than I do, so maybe this is all a moot point. I just don&#x27;t see why anyone can be _certain_ they don&#x27;t have a hard legal wall here.",
+             "title": null,
+             "type": "comment",
+             "url": null
+            },
+            {
+             "author": "csoghoian",
+             "children": [
+              {
+               "author": "tptacek",
+               "children": [],
+               "created_at": "2026-12-04T17:26:54.000Z",
+               "created_at_i": 1796405214,
+               "id": 50763910,
+               "options": [],
+               "parent_id": 50763701,
+               "points": null,
+               "story_id": 50762585,
+               "text": "This is about disclosure of classified information; it increases the stakes for leaks involving cryptography. But we&#x27;re not talking about leaked classified information.",
+               "title": null,
+               "type": "comment",
+               "url": null
+              }
+             ],
+             "created_at": "2026-12-04T17:13:27.000Z",
+             "created_at_i": 1796404407,
+             "id": 50763701,
+             "options": [],
+             "parent_id": 50763260,
+             "points": null,
+             "story_id": 50762585,
+             "text": "One of the most severe parts of the Espionage Act actually involves cryptography.\n<a href=\"https:&#x2F;&#x2F;www.law.cornell.edu&#x2F;uscode&#x2F;text&#x2F;18&#x2F;798\" rel=\"nofollow\">https:&#x2F;&#x2F;www.law.cornell.edu&#x2F;uscode&#x2F;text&#x2F;18&#x2F;798</a><p>This was something that the Espionage Act Reform Act tries to fix.\nSee: <a href=\"https:&#x2F;&#x2F;www.wyden.senate.gov&#x2F;imo&#x2F;media&#x2F;doc&#x2F;The%20Espionage%20Act%20Reform%20Act%20of%202020%20%20one%20pager%20FAQs.pdf\" rel=\"nofollow\">https:&#x2F;&#x2F;www.wyden.senate.gov&#x2F;imo&#x2F;media&#x2F;doc&#x2F;The%20Espionage%2...</a>\n<a href=\"https:&#x2F;&#x2F;www.congress.gov&#x2F;bill&#x2F;116th-congress&#x2F;senate-bill&#x2F;3402&#x2F;text\" rel=\"nofollow\">https:&#x2F;&#x2F;www.congress.gov&#x2F;bill&#x2F;116th-congress&#x2F;senate-bill&#x2F;340...</a>",
+             "title": null,
+             "type": "comment",
+             "url": null
+            }
+           ],
+           "created_at": "2026-12-04T16:44:02.000Z",
+           "created_at_i": 1796402642,
+           "id": 50763260,
+           "options": [],
+           "parent_id": 50763239,
+           "points": null,
+           "story_id": 50762585,
+           "text": "The USG can and does exert commercial pressure, but that creates civil liability, not Espionage Act exposure.",
+           "title": null,
+           "type": "comment",
+           "url": null
+          }
+         ],
+         "created_at": "2026-12-04T16:42:42.000Z",
+         "created_at_i": 1796402562,
+         "id": 50763239,
+         "options": [],
+         "parent_id": 50763193,
+         "points": null,
+         "story_id": 50762585,
+         "text": "Fair, I guess I was envisioning that the zillion dollar contract with the feds has a &#x27;all new crypto, plasma physics, and NBC research goes through us for classification review&#x27; clause, which would fit the bill on gag orders.<p>Again, I&#x27;m not suggesting this is the case, but it seems plausible.",
+         "title": null,
+         "type": "comment",
+         "url": null
+        }
+       ],
+       "created_at": "2026-12-04T16:40:35.000Z",
+       "created_at_i": 1796402435,
+       "id": 50763193,
+       "options": [],
+       "parent_id": 50763155,
+       "points": null,
+       "story_id": 50762585,
+       "text": "If the frontier labs make discoveries derived from classified information revealed to them, they can be legally prevented from disclosing, of course, but the premise of this article is that they independently discovered something.",
+       "title": null,
+       "type": "comment",
+       "url": null
+      }
+     ],
+     "created_at": "2026-12-04T16:38:54.000Z",
+     "created_at_i": 1796402334,
+     "id": 50763155,
+     "options": [],
+     "parent_id": 50763052,
+     "points": null,
+     "story_id": 50762585,
+     "text": "I&#x27;m not saying they did, but couldn&#x27;t the US government have agreements in place with Ant&#x2F;OpenAI that make them subject to the Espionage act, like any other vendor that processes of classified information?<p>That would be a legally binding &#x27;gag&#x27;.",
+     "title": null,
+     "type": "comment",
+     "url": null
+    },
+    {
+     "author": "notRobot",
+     "children": [
+      {
+       "author": "lkjdsklf",
+       "children": [
+        {
+         "author": "gimlichgu",
+         "children": [],
+         "created_at": "2026-12-04T16:55:00.000Z",
+         "created_at_i": 1796403300,
+         "id": 50763427,
+         "options": [],
+         "parent_id": 50763277,
+         "points": null,
+         "story_id": 50762585,
+         "text": "It&#x27;s not weird that someone would say that it&#x27;s just the truth, take it or leave it as it is given to you to receive it.",
+         "title": null,
+         "type": "comment",
+         "url": null
+        },
+        {
+         "author": "tptacek",
+         "children": [
+          {
+           "author": "bigyabai",
+           "children": [
+            {
+             "author": "tptacek",
+             "children": [],
+             "created_at": "2026-12-04T17:25:50.000Z",
+             "created_at_i": 1796405150,
+             "id": 50763889,
+             "options": [],
+             "parent_id": 50763707,
+             "points": null,
+             "story_id": 50762585,
+             "text": "This letter refers to instructions to tech companies not to notify the public about demands for information.",
+             "title": null,
+             "type": "comment",
+             "url": null
+            }
+           ],
+           "created_at": "2026-12-04T17:13:56.000Z",
+           "created_at_i": 1796404436,
+           "id": 50763707,
+           "options": [],
+           "parent_id": 50763489,
+           "points": null,
+           "story_id": 50762585,
+           "text": "It seems to compel companies against disclosing general practices that lead to requests for information, too. Cryptographic attacks are likely included, if so.<p><a href=\"https:&#x2F;&#x2F;www.wyden.senate.gov&#x2F;imo&#x2F;media&#x2F;doc&#x2F;wyden_smartphone_push_notification_surveillance_letter.pdf\" rel=\"nofollow\">https:&#x2F;&#x2F;www.wyden.senate.gov&#x2F;imo&#x2F;media&#x2F;doc&#x2F;wyden_smartphone_...</a>",
+           "title": null,
+           "type": "comment",
+           "url": null
+          },
+          {
+           "author": "schoen",
+           "children": [
+            {
+             "author": "lkjdsklf",
+             "children": [
+              {
+               "author": "schoen",
+               "children": [],
+               "created_at": "2026-12-05T03:08:01.000Z",
+               "created_at_i": 1796440081,
+               "id": 50769804,
+               "options": [],
+               "parent_id": 50769670,
+               "points": null,
+               "story_id": 50762585,
+               "text": "The NSL gag order power is a specific statutory power under 18 USC §2709(c) and not a default power of the government to gag people about arbitrary subjects.<p>I agree with your point if you&#x27;re saying &quot;nuclear technology is not the only subject matter where gag orders may exist&quot; (very true!), but not if you&#x27;re saying &quot;the government has a generic legal means to order arbitrary people not to talk about arbitrary topics or not to reveal arbitrary information&quot; (not true, as far as I know).",
+               "title": null,
+               "type": "comment",
+               "url": null
+              }
+             ],
+             "created_at": "2026-12-05T02:49:02.000Z",
+             "created_at_i": 1796438942,
+             "id": 50769670,
+             "options": [],
+             "parent_id": 50764153,
+             "points": null,
+             "story_id": 50762585,
+             "text": "Well first off, the original claim was that gag orders about non-nuclear secrets are not legally binding. NSLs absolutely contain gag orders and don’t have anything to do with nuclear secrets. So that’s just entirely untrue.<p>The point wasn’t that the nsa could use an nsl to gag frontier labs on this issue. The point was that if nsls hold up to legal scrutiny, and they do, then the government can obviously gag them. The courts are fine with it.<p>courts issue gag orders in all kinds of cases. And yes, they are legally binding. And no, they often have nothing you do with nuclear secrets<p>NSLs are just an example of the courts being fine with government placing gag orders on corporations. It’s not the literal mechanism that would be used in this  case.<p>No one was talking about “generic gag order” at all because that doesn’t make sense. Gag orders are always constrained to specific information and to specific people.",
+             "title": null,
+             "type": "comment",
+             "url": null
+            }
+           ],
+           "created_at": "2026-12-04T17:43:38.000Z",
+           "created_at_i": 1796406218,
+           "id": 50764153,
+           "options": [],
+           "parent_id": 50763489,
+           "points": null,
+           "story_id": 50762585,
+           "text": "&quot;NSLs are a generic gag order&quot; rather than &quot;NSLs are a weird exceptional <i>form of data demand</i> with weird exceptional secrecy rules&quot; is this incredibly persistent myth or misconception, and I&#x27;ve never understood where it came from.",
+           "title": null,
+           "type": "comment",
+           "url": null
+          }
+         ],
+         "created_at": "2026-12-04T16:58:25.000Z",
+         "created_at_i": 1796403505,
+         "id": 50763489,
+         "options": [],
+         "parent_id": 50763277,
+         "points": null,
+         "story_id": 50762585,
+         "text": "NSLs prevent people from disclosing government requests for information. They are not a general tool for getting people not to talk about anything.",
+         "title": null,
+         "type": "comment",
+         "url": null
+        }
+       ],
+       "created_at": "2026-12-04T16:45:03.000Z",
+       "created_at_i": 1796402703,
+       "id": 50763277,
+       "options": [],
+       "parent_id": 50763172,
+       "points": null,
+       "story_id": 50762585,
+       "text": "The most famous example being national security letters.<p>It&#x27;s kind of weird to see someone here say they aren&#x27;t binding since those had a huge impact on the tech industry.",
+       "title": null,
+       "type": "comment",
+       "url": null
+      },
+      {
+       "author": "torginus",
+       "children": [
+        {
+         "author": "esseph",
+         "children": [
+          {
+           "author": "entrope",
+           "children": [
+            {
+             "author": "Bender",
+             "children": [
+              {
+               "author": "tinfever",
+               "children": [],
+               "created_at": "2026-12-04T22:00:56.000Z",
+               "created_at_i": 1796421656,
+               "id": 50767510,
+               "options": [],
+               "parent_id": 50765033,
+               "points": null,
+               "story_id": 50762585,
+               "text": "&quot;Unfortunately how things work and how they are written are rarely the same.&quot;<p>Which is ironic because LLMs end up trained on how things are written, rather than how they are. One could argue the difference between the two is called wisdom.",
+               "title": null,
+               "type": "comment",
+               "url": null
+              }
+             ],
+             "created_at": "2026-12-04T18:45:26.000Z",
+             "created_at_i": 1796409926,
+             "id": 50765033,
+             "options": [],
+             "parent_id": 50764407,
+             "points": null,
+             "story_id": 50762585,
+             "text": "Laws aside, corporations will cooperate with the government or the government can make it nearly impossible to do business.  This is not written anywhere, it&#x27;s just the way it works and how it was explained to me when I tried to get a large company to implement warrant canaries.  I was interfacing with the authoritative and experienced people on this topic.<p>Unfortunately how things work and how they are written are rarely the same.",
+             "title": null,
+             "type": "comment",
+             "url": null
+            },
+            {
+             "author": "esseph",
+             "children": [
+              {
+               "author": "spolitry",
+               "children": [],
+               "created_at": "2026-12-05T15:22:55.000Z",
+               "created_at_i": 1796484175,
+               "id": 50774422,
+               "options": [],
+               "parent_id": 50767555,
+               "points": null,
+               "story_id": 50762585,
+               "text": "How is that a threat?",
+               "title": null,
+               "type": "comment",
+               "url": null
+              }
+             ],
+             "created_at": "2026-12-04T22:05:46.000Z",
+             "created_at_i": 1796421946,
+             "id": 50767555,
+             "options": [],
+             "parent_id": 50764407,
+             "points": null,
+             "story_id": 50762585,
+             "text": "&gt; No government agency can compel anyone, corporate or otherwise, to sign an NDA based on a conversation.<p>&gt; But there&#x27;s no magic or secret law that lets them force people into NDAs.<p>&quot;In late November, the Washington Post reported that Defense Secretary Hegseth and Deputy Secretary Feinberg discussed using the DPA to pressure Nvidia to bring back Jensen Huang as CEO. The reported idea was to threaten to shift more of Nvidia&#x27;s manufacturing toward military projects unless the board restored Huang.&quot;",
+             "title": null,
+             "type": "comment",
+             "url": null
+            },
+            {
+             "author": "kube-system",
+             "children": [],
+             "created_at": "2026-12-05T01:04:57.000Z",
+             "created_at_i": 1796432697,
+             "id": 50769058,
+             "options": [],
+             "parent_id": 50764407,
+             "points": null,
+             "story_id": 50762585,
+             "text": "The &quot;magic&quot; that compels companies into signing NDAs is called: big buckets of government-contract money.",
+             "title": null,
+             "type": "comment",
+             "url": null
+            }
+           ],
+           "created_at": "2026-12-04T17:58:33.000Z",
+           "created_at_i": 1796407113,
+           "id": 50764407,
+           "options": [],
+           "parent_id": 50763729,
+           "points": null,
+           "story_id": 50762585,
+           "text": "No government agency can compel anyone, corporate or otherwise, to sign an NDA based on a conversation. They can demand that you sign an NDA before they tell you any of a wide variety of things.  They&#x27;re legally obliged to answer other questions, and to not discriminate against the random (non-NDA-signing) public on other topics.  But there&#x27;s no magic or secret law that lets them force people into NDAs.",
+           "title": null,
+           "type": "comment",
+           "url": null
+          }
+         ],
+         "created_at": "2026-12-04T17:15:38.000Z",
+         "created_at_i": 1796404538,
+         "id": 50763729,
+         "options": [],
+         "parent_id": 50763317,
+         "points": null,
+         "story_id": 50762585,
+         "text": "If the NSA has a convo with your company, they can require you to sign an SF-312 which is a non-disclosure. This can cover state secrets and then would also have potential espionage age weight behind violations.",
+         "title": null,
+         "type": "comment",
+         "url": null
+        },
+        {
+         "author": "schoen",
+         "children": [],
+         "created_at": "2026-12-04T17:44:18.000Z",
+         "created_at_i": 1796406258,
+         "id": 50764165,
+         "options": [],
+         "parent_id": 50763317,
+         "points": null,
+         "story_id": 50762585,
+         "text": "The gag orders are about the existence of the NSL. They&#x27;re not what the NSL is <i>for</i> or what it <i>does</i>.",
+         "title": null,
+         "type": "comment",
+         "url": null
+        }
+       ],
+       "created_at": "2026-12-04T16:48:14.000Z",
+       "created_at_i": 1796402894,
+       "id": 50763317,
+       "options": [],
+       "parent_id": 50763172,
+       "points": null,
+       "story_id": 50762585,
+       "text": "From your link:<p>&gt;The (US) government has issued hundreds of thousands of such NSLs accompanied with gag orders. The gag orders have been upheld in court.<p>Its often someone states something on HN with conviction, that turns out to be not true. Gag orders seem to be a quite mundane tool of the US justice system, on all sorts of legal matters.",
+       "title": null,
+       "type": "comment",
+       "url": null
+      }
+     ],
+     "created_at": "2026-12-04T16:39:47.000Z",
+     "created_at_i": 1796402387,
+     "id": 50763172,
+     "options": [],
+     "parent_id": 50763052,
+     "points": null,
+     "story_id": 50762585,
+     "text": "Not quite true. Legally binding gag orders, suppression orders, and confidentiality rules apply to plenty of non-nuclear secrets.<p><a href=\"https:&#x2F;&#x2F;en.wikipedia.org&#x2F;wiki&#x2F;Gag_order\" rel=\"nofollow\">https:&#x2F;&#x2F;en.wikipedia.org&#x2F;wiki&#x2F;Gag_order</a>",
+     "title": null,
+     "type": "comment",
+     "url": null
+    },
+    {
+     "author": "redwood",
+     "children": [],
+     "created_at": "2026-12-04T16:41:25.000Z",
+     "created_at_i": 1796402485,
+     "id": 50763217,
+     "options": [],
+     "parent_id": 50763052,
+     "points": null,
+     "story_id": 50762585,
+     "text": "That really true? Are you sure that there is an argument to be made that emergency powers could leverage the nuclear association you describe through the argument that breaking worldwide encryption would also mean breaking nuclear sec?",
+     "title": null,
+     "type": "comment",
+     "url": null
+    },
+    {
+     "author": "quotemstr",
+     "children": [
+      {
+       "author": "jsLavaGoat",
+       "children": [
+        {
+         "author": "quotemstr",
+         "children": [],
+         "created_at": "2026-12-04T17:41:32.000Z",
+         "created_at_i": 1796406092,
+         "id": 50764134,
+         "options": [],
+         "parent_id": 50763465,
+         "points": null,
+         "story_id": 50762585,
+         "text": "Do you have any evidence to the contrary? Where has the born secret doctrine been upheld?",
+         "title": null,
+         "type": "comment",
+         "url": null
+        }
+       ],
+       "created_at": "2026-12-04T16:57:22.000Z",
+       "created_at_i": 1796403442,
+       "id": 50763465,
+       "options": [],
+       "parent_id": 50763240,
+       "points": null,
+       "story_id": 50762585,
+       "text": "This may be what you wish were true, but it is not the case.",
+       "title": null,
+       "type": "comment",
+       "url": null
+      }
+     ],
+     "created_at": "2026-12-04T16:42:45.000Z",
+     "created_at_i": 1796402565,
+     "id": 50763240,
+     "options": [],
+     "parent_id": 50763052,
+     "points": null,
+     "story_id": 50762585,
+     "text": "The constitutionality of the nuclear case is dubious as well. The government has no authority in any domain whatsoever to prevent the disclosure of scientific and mathematical facts.",
+     "title": null,
+     "type": "comment",
+     "url": null
+    },
+    {
+     "author": "BigTTYGothGF",
+     "children": [],
+     "created_at": "2026-12-04T16:46:54.000Z",
+     "created_at_i": 1796402814,
+     "id": 50763301,
+     "options": [],
+     "parent_id": 50763052,
+     "points": null,
+     "story_id": 50762585,
+     "text": "&gt; There is no such thing as a legally binding &quot;gag order&quot; on non-nuclear secrets<p>Doesn&#x27;t mean they can&#x27;t try, and maybe even get away with it.",
+     "title": null,
+     "type": "comment",
+     "url": null
+    },
+    {
+     "author": "tjwebbnorfolk",
+     "children": [
+      {
+       "author": "tptacek",
+       "children": [
+        {
+         "author": "tialaramex",
+         "children": [
+          {
+           "author": "JoshTriplett",
+           "children": [
+            {
+             "author": "minimaltom",
+             "children": [],
+             "created_at": "2026-12-04T22:16:35.000Z",
+             "created_at_i": 1796422595,
+             "id": 50767690,
+             "options": [],
+             "parent_id": 50764947,
+             "points": null,
+             "story_id": 50762585,
+             "text": "I heard this story early in my career. iirc, it started as a fax then they switched it to email. Im not sure if anyone has ever opened that inbox.",
+             "title": null,
+             "type": "comment",
+             "url": null
+            }
+           ],
+           "created_at": "2026-12-04T18:39:21.000Z",
+           "created_at_i": 1796409561,
+           "id": 50764947,
+           "options": [],
+           "parent_id": 50763776,
+           "points": null,
+           "story_id": 50762585,
+           "text": "&gt; At the tail end of this era Mozilla&#x27;s &quot;bugtraq&quot; even had code so that you could tell the automation &quot;We want to ship this new product with cryptography in it&quot; and it would cause all the futile paperwork for export controls to be emitted automatically.<p>Likewise, Debian generated an automated notice for every single package uploaded to their archive (since it might have cryptography in it).<p>I don&#x27;t know precisely how the causation went, but I&#x27;ve seen widespread speculation that the subsequent &quot;okay, fine, we don&#x27;t need notice any more&quot; change happened because of these types of intentional high-volume notification.<p>Malicious compliance works.",
+           "title": null,
+           "type": "comment",
+           "url": null
+          }
+         ],
+         "created_at": "2026-12-04T17:18:33.000Z",
+         "created_at_i": 1796404713,
+         "id": 50763776,
+         "options": [],
+         "parent_id": 50763513,
+         "points": null,
+         "story_id": 50762585,
+         "text": "At the tail end of this era Mozilla&#x27;s &quot;bugtraq&quot; even had code so that you could tell the automation &quot;We want to ship this new product with cryptography in it&quot; and it would cause all the futile paperwork for export controls to be emitted automatically.<p>&quot;Satisfy export controls&quot; just becomes another (albeit more pointless) ship step after &quot;UX team sign off&quot; and &quot;Write release notes&quot;.<p>This is after the stupidity of &quot;Export only&quot; weak ciphers that just make everything pointlessly worse but before the modern era in which this bureaucracy was dismantled.<p>Edited: s&#x2F;Expert&#x2F;Export&#x2F;",
+         "title": null,
+         "type": "comment",
+         "url": null
+        }
+       ],
+       "created_at": "2026-12-04T16:59:55.000Z",
+       "created_at_i": 1796403595,
+       "id": 50763513,
+       "options": [],
+       "parent_id": 50763368,
+       "points": null,
+       "story_id": 50762585,
+       "text": "I worked in this field and shipped cryptography in the 1990s and had to deal with export controls. There were no secrets and no gag orders; just regulations on who you could allow to download your code, or who you could ship it to.",
+       "title": null,
+       "type": "comment",
+       "url": null
+      },
+      {
+       "author": "cowlevel",
+       "children": [],
+       "created_at": "2026-12-04T18:07:47.000Z",
+       "created_at_i": 1796407667,
+       "id": 50764536,
+       "options": [],
+       "parent_id": 50763368,
+       "points": null,
+       "story_id": 50762585,
+       "text": "<i>Normal</i> cryptography (that used to be advanced) is <i>still</i> classified as a munition, but with reduced export controls, but still with export controls. Microsoft has to deal with the government for Windows&#x27;s TLS library.",
+       "title": null,
+       "type": "comment",
+       "url": null
+      }
+     ],
+     "created_at": "2026-12-04T16:50:56.000Z",
+     "created_at_i": 1796403056,
+     "id": 50763368,
+     "options": [],
+     "parent_id": 50763052,
+     "points": null,
+     "story_id": 50762585,
+     "text": "Advanced cryptography was classified as a munition until the 90s. They could simply reclassify it and control its distribution that way.<p>There are a lot of ways to keep people quiet",
+     "title": null,
+     "type": "comment",
+     "url": null
+    },
+    {
+     "author": "popkkksidhd",
+     "children": [],
+     "created_at": "2026-12-04T16:59:08.000Z",
+     "created_at_i": 1796403548,
+     "id": 50763500,
+     "options": [],
+     "parent_id": 50763052,
+     "points": null,
+     "story_id": 50762585,
+     "text": "The article said nothing about legally binding. HN posters have huge blind spots when it comes to how the world actually works.",
+     "title": null,
+     "type": "comment",
+     "url": null
+    },
+    {
+     "author": "codethief",
+     "children": [],
+     "created_at": "2026-12-04T17:00:55.000Z",
+     "created_at_i": 1796403655,
+     "id": 50763530,
+     "options": [],
+     "parent_id": 50763052,
+     "points": null,
+     "story_id": 50762585,
+     "text": "&gt; on non-nuclear secrets<p>Context for those not familiar with the US legal system: <a href=\"https:&#x2F;&#x2F;en.wikipedia.org&#x2F;wiki&#x2F;Born_secret\" rel=\"nofollow\">https:&#x2F;&#x2F;en.wikipedia.org&#x2F;wiki&#x2F;Born_secret</a>",
+     "title": null,
+     "type": "comment",
+     "url": null
+    },
+    {
+     "author": "csoghoian",
+     "children": [
+      {
+       "author": "spolitry",
+       "children": [],
+       "created_at": "2026-12-05T15:24:04.000Z",
+       "created_at_i": 1796484244,
+       "id": 50774436,
+       "options": [],
+       "parent_id": 50763622,
+       "points": null,
+       "story_id": 50762585,
+       "text": "That&#x27;s Anthropic oligarchs colluding, not coercion.",
+       "title": null,
+       "type": "comment",
+       "url": null
+      }
+     ],
+     "created_at": "2026-12-04T17:07:59.000Z",
+     "created_at_i": 1796404079,
+     "id": 50763622,
+     "options": [],
+     "parent_id": 50763052,
+     "points": null,
+     "story_id": 50762585,
+     "text": "The US government also lacked the authority to restrict foreigners&#x27; cloud-based access to Anthropic&#x27;s Mythos this summer, but that didn&#x27;t stop BIS from issuing the order nor did it stop Anthropic from complying. <a href=\"https:&#x2F;&#x2F;www.politico.com&#x2F;news&#x2F;2026&#x2F;06&#x2F;18&#x2F;trump-anthropic-ai-export-controls-00966118\" rel=\"nofollow\">https:&#x2F;&#x2F;www.politico.com&#x2F;news&#x2F;2026&#x2F;06&#x2F;18&#x2F;trump-anthropic-ai-...</a><p>The actual limits of the government&#x27;s powers only matter if the receiving party to an illegal order wants to fight it. And with the threat of AI regulation looming, companies may just decide to go along with the orders, to avoid more pain down the road.",
+     "title": null,
+     "type": "comment",
+     "url": null
+    },
+    {
+     "author": "wildzzz",
+     "children": [
+      {
+       "author": "bigfatkitten",
+       "children": [
+        {
+         "author": "wildzzz",
+         "children": [
+          {
+           "author": "akerl_",
+           "children": [],
+           "created_at": "2026-12-05T03:11:30.000Z",
+           "created_at_i": 1796440290,
+           "id": 50769821,
+           "options": [],
+           "parent_id": 50768674,
+           "points": null,
+           "story_id": 50762585,
+           "text": "I don’t think anybody is disputing that if the US government brought in contractors to work on a classified US government project, the resulting discoveries could be classified.<p>That’s very different from a company or individual discovering a vulnerability and then the government trying to bar them from talking about it.",
+           "title": null,
+           "type": "comment",
+           "url": null
+          }
+         ],
+         "created_at": "2026-12-05T00:13:44.000Z",
+         "created_at_i": 1796429624,
+         "id": 50768674,
+         "options": [],
+         "parent_id": 50766680,
+         "points": null,
+         "story_id": 50762585,
+         "text": "There&#x27;s no reason why an anthropic engineer couldn&#x27;t be given a clearance and the compute was performed at one of the numerous data centers that qualify for classified data processing.",
+         "title": null,
+         "type": "comment",
+         "url": null
+        }
+       ],
+       "created_at": "2026-12-04T20:51:56.000Z",
+       "created_at_i": 1796417516,
+       "id": 50766680,
+       "options": [],
+       "parent_id": 50763877,
+       "points": null,
+       "story_id": 50762585,
+       "text": "Pays Anthropic to instruct their uncleared researchers to develop classified research on their infrastructure which is not authorised to store, process or communicate classified information?",
+       "title": null,
+       "type": "comment",
+       "url": null
+      }
+     ],
+     "created_at": "2026-12-04T17:25:05.000Z",
+     "created_at_i": 1796405105,
+     "id": 50763877,
+     "options": [],
+     "parent_id": 50763052,
+     "points": null,
+     "story_id": 50762585,
+     "text": "NSA reads Anthropic in on some classified research into breaking crypto. Pays Anthropic to develop it further and they succeed. Now that exploit falls under a classification and no one can release it without going to jail.",
+     "title": null,
+     "type": "comment",
+     "url": null
+    },
+    {
+     "author": "WarmWash",
+     "children": [],
+     "created_at": "2026-12-04T18:43:08.000Z",
+     "created_at_i": 1796409788,
+     "id": 50765000,
+     "options": [],
+     "parent_id": 50763052,
+     "points": null,
+     "story_id": 50762585,
+     "text": "I think the legality of a gag order would come second to what anyone who knows about it would gain from sharing it.<p>No one is being injured or tortured, they&#x27;re simply holding back the gates of something that could really only be used for negative disruptions, without much material gain for themselves. It&#x27;s really only all downsides to let it out.<p>So while perhaps legally ambiguous, I doubt anyone is pushing back on it.",
+     "title": null,
+     "type": "comment",
+     "url": null
+    },
+    {
+     "author": "vesche",
+     "children": [
+      {
+       "author": "tptacek",
+       "children": [
+        {
+         "author": "ramblurr",
+         "children": [],
+         "created_at": "2026-12-04T21:50:32.000Z",
+         "created_at_i": 1796421032,
+         "id": 50767394,
+         "options": [],
+         "parent_id": 50765663,
+         "points": null,
+         "story_id": 50762585,
+         "text": "I can&#x27;t wait for the Security Cryptography Whatever ep about this. Either the one in a few weeks that discusses this week&#x27;s internet panic or the one in a few years () when w&#x2F;e the math is dropped.",
+         "title": null,
+         "type": "comment",
+         "url": null
+        }
+       ],
+       "created_at": "2026-12-04T19:29:41.000Z",
+       "created_at_i": 1796412581,
+       "id": 50765663,
+       "options": [],
+       "parent_id": 50765290,
+       "points": null,
+       "story_id": 50762585,
+       "text": "The word &quot;absolutely&quot; must mean something different to you than it does to me. I posted a contemporaneous reference, from a point where Invention Secrecy was already in effect, that directly contradicts the claim that the USG can declare independently invented cryptanalytic results secret and suppress their disclosure.<p>The President can sign whatever executive orders he wants; executive orders are not legally binding on private actors.<p>It&#x27;s the First Law of Message Boards, yet again: it&#x27;s <i>so much more interesting and fun</i> to talk about a world where NSA can decide a cryptanalytic result is classified and gag the discoverers. Think of all the crazy things that might be known, to the elite insiders, to be broken! The truth is that you could hit the jackpot with Deepseek 4.1 tonight and solve factoring, breaking all of RSA, and just post it in on Pastebin. Nothing would happen, except you&#x27;d be in the newspaper I guess.",
+       "title": null,
+       "type": "comment",
+       "url": null
+      }
+     ],
+     "created_at": "2026-12-04T19:03:15.000Z",
+     "created_at_i": 1796410995,
+     "id": 50765290,
+     "options": [],
+     "parent_id": 50763052,
+     "points": null,
+     "story_id": 50762585,
+     "text": "This is absolutely not true. Look into the Invention Secrecy Act (been in place since the end of WWII) &#x2F; 35 USC 181-188, 18 USC 798, and at least one Executive Order from earlier this year on AI cybersecurity policy.",
+     "title": null,
+     "type": "comment",
+     "url": null
+    },
+    {
+     "author": "le-mark",
+     "children": [
+      {
+       "author": "tptacek",
+       "children": [],
+       "created_at": "2026-12-05T03:00:27.000Z",
+       "created_at_i": 1796439627,
+       "id": 50769750,
+       "options": [],
+       "parent_id": 50769688,
+       "points": null,
+       "story_id": 50762585,
+       "text": "That&#x27;s not how the law works.",
+       "title": null,
+       "type": "comment",
+       "url": null
+      }
+     ],
+     "created_at": "2026-12-05T02:50:55.000Z",
+     "created_at_i": 1796439055,
+     "id": 50769688,
+     "options": [],
+     "parent_id": 50763052,
+     "points": null,
+     "story_id": 50762585,
+     "text": "&gt; There is no such thing as a legally binding &quot;gag order&quot; on non-nuclear secrets<p>If one takes leading ai researchers statements at face value, ai, rsi, and super intelligence have potential to be at least as hazardous to humanity as nuclear weapons.",
+     "title": null,
+     "type": "comment",
+     "url": null
+    }
+   ],
+   "created_at": "2026-12-04T16:32:09.000Z",
+   "created_at_i": 1796401929,
+   "id": 50763052,
+   "options": [],
+   "parent_id": 50762585,
+   "points": null,
+   "story_id": 50762585,
+   "text": "There is no such thing as a legally binding &quot;gag order&quot; on non-nuclear secrets; NSA has no mechanism to &quot;gag&quot; a frontier lab about cryptography releases, though there&#x27;s obviously lots of social and commercial pressure they can exert.",
+   "title": null,
+   "type": "comment",
+   "url": null
+  }
+ ],
+ "created_at": "2026-12-04T16:00:11.000Z",
+ "created_at_i": 1796400011,
+ "id": 50762585,
+ "options": [],
+ "parent_id": null,
+ "points": 955,
+ "story_id": 50762585,
+ "text": null,
+ "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+ "type": "story",
+ "url": "https://an.dywa.ng/ecc.html"
+}

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:thr="http://purl.org/syndication/thread/1.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <title type="text">Weblog van Sanne</title>
+  <link href="https://blog.example.test/" rel="alternate"/>
+  <link href="https://blog.example.test/feed.atom" rel="self"/>
+  <id>tag:blog.example.test,2026:feed</id>
+  <updated>2026-11-23T09:00:00Z</updated>
+  <entry>
+    <title type="html">Moestuin in &lt;em&gt;november&lt;/em&gt;</title>
+    <link href="/2026/11/moestuin"/>
+    <link rel="replies" type="text/html" href="/2026/11/moestuin#reacties" thr:count="3"/>
+    <author><name>Sanne Bakker</name><email>sanne@blog.example.test</email></author>
+    <media:group><media:content url="/foto/prei.webp" medium="image"/></media:group>
+    <id>tag:blog.example.test,2026:moestuin</id>
+    <published>2026-11-20T12:00:00Z</published>
+    <updated>2026-11-21T08:00:00Z</updated>
+    <summary type="xhtml"><div xmlns="http://www.w3.org/1999/xhtml"><p>Prei en <strong>boerenkool</strong> staan er goed bij.</p></div></summary>
+  </entry>
+  <entry>
+    <title>Zuurdesem, week twee</title>
+    <link rel="alternate" href="https://blog.example.test/2026/11/zuurdesem"/>
+    <id>tag:blog.example.test,2026:zuurdesem</id>
+    <updated>2026-11-23T08:15:00Z</updated>
+    <thr:total>0</thr:total>
+    <content type="html">&lt;p&gt;Het brood rijst eindelijk.&lt;/p&gt;</content>
+  </entry>
+</feed>

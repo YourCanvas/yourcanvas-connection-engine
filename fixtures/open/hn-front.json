@@ -1,0 +1,100 @@
+{
+ "hits": [
+  {
+   "_tags": [
+    "story",
+    "author_cbeuw",
+    "story_50762585",
+    "front_page"
+   ],
+   "author": "cbeuw",
+   "created_at": "2026-12-04T16:00:11Z",
+   "created_at_i": 1796400011,
+   "num_comments": 644,
+   "objectID": "50762585",
+   "points": 955,
+   "story_id": 50762585,
+   "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+   "updated_at": "2026-12-05T15:31:24Z",
+   "url": "https://an.dywa.ng/ecc.html"
+  },
+  {
+   "_tags": [
+    "story",
+    "author_maplet",
+    "story_50768834",
+    "front_page"
+   ],
+   "author": "maplet",
+   "created_at": "2026-12-05T00:32:42Z",
+   "created_at_i": 1796430762,
+   "num_comments": 364,
+   "objectID": "50768834",
+   "points": 736,
+   "story_id": 50768834,
+   "title": "My OpenAI Dot made a discovery without me asking",
+   "updated_at": "2026-12-05T15:36:07Z",
+   "url": "https://echo.ls/dots-cwc/"
+  },
+  {
+   "_tags": [
+    "story",
+    "author_theanonymousone",
+    "story_50757517",
+    "front_page"
+   ],
+   "author": "theanonymousone",
+   "created_at": "2026-12-04T07:24:44Z",
+   "created_at_i": 1796369084,
+   "num_comments": 425,
+   "objectID": "50757517",
+   "points": 632,
+   "story_id": 50757517,
+   "title": "Intellectual Debt After Generative AI",
+   "updated_at": "2026-12-05T15:35:39Z",
+   "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/"
+  },
+  {
+   "_tags": [
+    "story",
+    "author_tornikeo",
+    "story_50772169",
+    "front_page"
+   ],
+   "author": "tornikeo",
+   "created_at": "2026-12-05T10:41:53Z",
+   "created_at_i": 1796467313,
+   "num_comments": 283,
+   "objectID": "50772169",
+   "points": 596,
+   "story_id": 50772169,
+   "title": "Attention Costs $100k",
+   "updated_at": "2026-12-05T15:36:07Z",
+   "url": "https://tornikeo.com/your-attention-costs-100k/"
+  },
+  {
+   "_tags": [
+    "story",
+    "author_kls0e",
+    "story_50762368",
+    "front_page"
+   ],
+   "author": "kls0e",
+   "created_at": "2026-12-04T15:44:29Z",
+   "created_at_i": 1796399069,
+   "num_comments": 190,
+   "objectID": "50762368",
+   "points": 573,
+   "story_id": 50762368,
+   "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+   "updated_at": "2026-12-05T15:33:22Z",
+   "url": "https://cleanyour.tv"
+  }
+ ],
+ "hitsPerPage": 30,
+ "nbHits": 30,
+ "nbPages": 1,
+ "page": 0,
+ "params": "tags=front_page&hitsPerPage=30&advancedSyntax=true&analyticsTags=backend",
+ "query": ""
+}

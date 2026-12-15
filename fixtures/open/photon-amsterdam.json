@@ -1,0 +1,35 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [4.8924534, 52.3730796] },
+      "properties": { "osm_type": "R", "osm_id": 271110, "osm_key": "place", "osm_value": "city", "type": "city", "countrycode": "NL", "name": "Amsterdam", "country": "Nederland", "state": "Noord-Holland", "county": "Amsterdam", "extent": [4.7287589, 52.4310638, 5.0791619, 52.2781742] }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-74.1909719, 42.9386911] },
+      "properties": { "osm_type": "N", "osm_id": 158835127, "osm_key": "place", "osm_value": "city", "type": "city", "countrycode": "US", "name": "Amsterdam", "country": "United States", "state": "New York", "county": "Montgomery County" }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [30.6623614, -26.6236935] },
+      "properties": { "osm_type": "N", "osm_id": 1291537624, "osm_key": "place", "osm_value": "village", "type": "city", "countrycode": "ZA", "name": "Amsterdam", "country": "South Africa", "county": "Gert Sibande District Municipality" }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [4.9002179, 52.3788607] },
+      "properties": { "osm_type": "N", "osm_id": 3086913787, "osm_key": "railway", "osm_value": "station", "type": "house", "countrycode": "NL", "name": "Amsterdam Centraal", "city": "Amsterdam", "country": "Nederland", "state": "Noord-Holland", "postcode": "1012AB" }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [5.8700432, 51.9850112] },
+      "properties": { "osm_type": "W", "osm_id": 7362215, "osm_key": "highway", "osm_value": "secondary", "type": "street", "countrycode": "NL", "street": "Amsterdamseweg", "city": "Arnhem", "country": "Nederland", "state": "Gelderland" }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [-81.7339834, 28.7522016] },
+      "properties": { "osm_type": "N", "osm_id": 2443128105, "osm_key": "place", "osm_value": "hamlet", "type": "city", "countrycode": "US", "name": "Amsterdam", "country": "United States", "state": "Florida" }
+    }
+  ]
+}

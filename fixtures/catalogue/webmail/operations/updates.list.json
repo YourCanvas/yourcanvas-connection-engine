@@ -1,0 +1,103 @@
+{
+  "id": "updates.list",
+  "title": "List updates",
+  "description": "Updates from lists you follow, without ads: list name, sender, subject, when it came and its size.",
+  "effect": "read",
+  "input": {
+    "type": "object",
+    "properties": {},
+    "additionalProperties": false
+  },
+  "output": {
+    "type": "object",
+    "properties": {
+      "items": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "minLength": 1
+            },
+            "list": {
+              "type": "string"
+            },
+            "from": {
+              "type": "string"
+            },
+            "subject": {
+              "type": "string"
+            },
+            "at": {
+              "type": "string",
+              "minLength": 1
+            },
+            "size": {
+              "type": [
+                "number",
+                "null"
+              ]
+            }
+          },
+          "required": [
+            "id",
+            "list",
+            "from",
+            "subject",
+            "at",
+            "size"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "required": [
+      "items"
+    ],
+    "additionalProperties": false
+  },
+  "steps": [
+    {
+      "goto": "/updates"
+    },
+    {
+      "extract": {
+        "items": {
+          "css": "section.list li.update",
+          "skip": {
+            "css": ".badge",
+            "text": "Ad"
+          },
+          "each": {
+            "id": {
+              "get": "@data-id"
+            },
+            "list": {
+              "up": "section.list",
+              "css": "h2.list-name"
+            },
+            "from": {
+              "css": ".from"
+            },
+            "subject": {
+              "css": ".subject",
+              "without": ".tag"
+            },
+            "at": {
+              "css": "time.when",
+              "type": "date"
+            },
+            "size": {
+              "css": ".size",
+              "type": "number",
+              "default": null
+            }
+          }
+        }
+      },
+      "as": "updates"
+    }
+  ],
+  "returns": "updates"
+}

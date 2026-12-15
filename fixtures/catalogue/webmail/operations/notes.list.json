@@ -1,0 +1,52 @@
+{
+  "id": "notes.list",
+  "title": "List contact notes",
+  "description": "The notes beside your contacts. The page keeps them closed off, so this read fails with a plain reason.",
+  "effect": "read",
+  "input": {
+    "type": "object",
+    "properties": {},
+    "additionalProperties": false
+  },
+  "output": {
+    "type": "object",
+    "properties": {
+      "items": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "text": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "text"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "required": [
+      "items"
+    ],
+    "additionalProperties": false
+  },
+  "steps": [
+    {
+      "goto": "/contacts"
+    },
+    {
+      "extract": {
+        "items": {
+          "page": "#notes .note",
+          "each": {
+            "text": {}
+          }
+        }
+      },
+      "as": "notes"
+    }
+  ],
+  "returns": "notes"
+}

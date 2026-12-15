@@ -1,0 +1,28 @@
+{
+  "name": "yourcanvas-connection-engine",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "The Your Canvas connection engine: websites a person is signed in to as typed operations.",
+  "license": "AGPL-3.0-or-later",
+  "engines": {
+    "node": ">=26"
+  },
+  "packageManager": "pnpm@12.21.0",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "lint": "yourcanvas-comments",
+    "test": "node --import ./test/support/isolate.ts --test 'test/*.test.ts'",
+    "test:browser": "sh test/browser/run.sh"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "@yourcanvas/protocol": "https://github.com/YourCanvas/yourcanvas-protocol/releases/download/v0.1.145/yourcanvas-protocol-0.1.145.tgz",
+    "playwright-core": "1.65.1",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.6",
+    "typescript": "7.0.2"
+  }
+}

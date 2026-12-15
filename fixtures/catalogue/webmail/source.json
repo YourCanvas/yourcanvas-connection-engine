@@ -1,0 +1,21 @@
+{
+  "id": "webmail",
+  "name": "Test webmail",
+  "category": "mail",
+  "settings": {
+    "type": "object",
+    "properties": {
+      "server": { "type": "string", "format": "url", "description": "The webmail's address, such as http://127.0.0.1:8080." }
+    },
+    "required": ["server"],
+    "additionalProperties": false
+  },
+  "origins": ["{settings.server}"],
+  "operationOrigins": ["{settings.server}"],
+  "login": { "url": "{settings.server}/login" },
+  "account": { "page": "#account-email" },
+  "signedOut": "#login-form",
+  "challenge": "#challenge",
+  "requests": [{ "method": "POST", "origin": "{settings.server}", "path": "/api/rows/*" }],
+  "pacing": { "minIntervalMs": 0 }
+}

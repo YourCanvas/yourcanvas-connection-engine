@@ -1,0 +1,8 @@
+{
+  "URLBlocklist": ["chrome://*", "chrome-untrusted://*", "devtools://*", "file://*", "view-source:*"],
+  "URLAllowlist": ["chrome://sandbox"],
+  "DownloadRestrictions": 3,
+  "IncognitoModeAvailability": 1,
+  "BrowserGuestModeEnabled": false,
+  "BrowserAddPersonEnabled": false
+}

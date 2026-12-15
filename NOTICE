@@ -1,0 +1,38 @@
+YourCanvas connection engine
+Copyright (C) 2026 The YourCanvas authors
+
+Except where a directory or file says otherwise below, this program is free
+software: you can redistribute it and/or modify it under the terms of the GNU
+Affero General Public License as published by the Free Software Foundation,
+either version 3 of the License, or (at your option) any later version.
+
+Additional permissions under section 7 of the GNU Affero General Public
+License apply: see LICENSE-APP-STORE and LICENSE-EXTENSIONS.
+
+This program is distributed in the hope that it will be useful, but WITHOUT
+ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS
+FOR A PARTICULAR PURPOSE. See the GNU Affero General Public License for more
+details.
+
+You should have received a copy of the GNU Affero General Public License along
+with this program (see LICENSE). If not, see <https://www.gnu.org/licenses/>.
+
+Directories with their own LICENSE file, such as the source packages in
+fixtures/catalogue, are licensed under the terms in that file (MIT).
+
+image/seccomp.json is Playwright's system-call filter for Chromium (Docker's
+default with user namespaces allowed), Copyright (c) Microsoft Corporation,
+under the Apache License 2.0, whose text is in image/seccomp.json.LICENSE.
+
+The recorded answers in fixtures/open are copies of open data, each under its
+publisher's terms, which the source that reads it names in its credit (the
+Wikipedia texts under CC BY-SA 4.0).
+
+"YourCanvas" and the YourCanvas logo are trademarks. These licenses do not
+grant permission to use them.
+
+The fonts in src/render/fonts, Bricolage Grotesque (Copyright 2022 The
+Bricolage Grotesque Project Authors) and Instrument Sans (Copyright 2022 The
+Instrument Sans Project Authors), are under the SIL Open Font License 1.1, whose
+text is beside each font; the client draws widgets in them, and so does the
+engine when it draws one for an assistant to look at.

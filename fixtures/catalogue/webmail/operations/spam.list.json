@@ -1,0 +1,72 @@
+{
+  "id": "spam.list",
+  "title": "List spam",
+  "description": "The messages in your spam folder: sender and subject.",
+  "effect": "read",
+  "input": {
+    "type": "object",
+    "properties": {},
+    "additionalProperties": false
+  },
+  "output": {
+    "type": "object",
+    "properties": {
+      "items": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "minLength": 1
+            },
+            "from": {
+              "type": "string"
+            },
+            "subject": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "id",
+            "from",
+            "subject"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "required": [
+      "items"
+    ],
+    "additionalProperties": false
+  },
+  "steps": [
+    {
+      "goto": "/spam"
+    },
+    {
+      "extract": {
+        "items": {
+          "css": "#spam li.message",
+          "each": {
+            "id": {
+              "get": "@data-id"
+            },
+            "from": {
+              "css": ".from"
+            },
+            "subject": {
+              "css": ".subject"
+            }
+          }
+        }
+      },
+      "as": "spam"
+    }
+  ],
+  "returns": "spam",
+  "empty": {
+    "text": "Nothing in Spam."
+  }
+}

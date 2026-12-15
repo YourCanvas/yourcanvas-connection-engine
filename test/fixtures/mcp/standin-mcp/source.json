@@ -1,0 +1,11 @@
+{
+  "id": "standin-mcp",
+  "name": "Stand-in Automations",
+  "kind": "mcp",
+  "category": "tools",
+  "site": "https://automations.example.test",
+  "about": "Connects your assistant to the apps you link there.",
+  "costs": "Uses tasks from your Stand-in plan.",
+  "note": "One write switch covers every connected app. For a switch per action, pick one at automations.example.test.",
+  "mcp": { "url": "https://mcp.automations.example.test/api/connect" }
+}

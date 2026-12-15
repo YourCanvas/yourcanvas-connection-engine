@@ -1,0 +1,674 @@
+[
+    {
+        "id": "94f2a45a-eefe-44a4-b4bb-33be9c260047",
+        "type": "schoolvakanties",
+        "canonical": "https://www.rijksoverheid.nl/onderwerpen/schoolvakanties/overzicht-schoolvakanties-per-schooljaar/overzicht-schoolvakanties-2024-2025",
+        "content": [
+            {
+                "title": "Overzicht schoolvakanties schooljaar 2024-2025",
+                "schoolyear": "\n              2024-2025 \n            ",
+                "vacations": [
+                    {
+                        "type": "\n                         Herfstvakantie \n                    ",
+                        "compulsorydates": "false",
+                        "regions": [
+                            {
+                                "region": "noord",
+                                "startdate": "2024-10-26T00:00:00.000Z",
+                                "enddate": "2024-11-03T22:59:00.000Z"
+                            },
+                            {
+                                "region": "midden",
+                                "startdate": "2024-10-26T00:00:00.000Z",
+                                "enddate": "2024-11-03T22:59:00.000Z"
+                            },
+                            {
+                                "region": "zuid",
+                                "startdate": "2024-10-19T00:00:00.000Z",
+                                "enddate": "2024-10-27T22:59:00.000Z"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "\n                         Kerstvakantie \n                    ",
+                        "compulsorydates": "true",
+                        "regions": [
+                            {
+                                "region": "heel Nederland",
+                                "startdate": "2024-12-21T00:00:00.000Z",
+                                "enddate": "2025-01-05T22:59:00.000Z"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "\n                         Voorjaarsvakantie \n                    ",
+                        "compulsorydates": "false",
+                        "regions": [
+                            {
+                                "region": "noord",
+                                "startdate": "2025-02-15T00:00:00.000Z",
+                                "enddate": "2025-02-23T22:59:00.000Z"
+                            },
+                            {
+                                "region": "midden",
+                                "startdate": "2025-02-22T00:00:00.000Z",
+                                "enddate": "2025-03-02T22:59:00.000Z"
+                            },
+                            {
+                                "region": "zuid",
+                                "startdate": "2025-02-22T00:00:00.000Z",
+                                "enddate": "2025-03-02T22:59:00.000Z"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "\n                         Meivakantie \n                    ",
+                        "compulsorydates": "true",
+                        "regions": [
+                            {
+                                "region": "heel Nederland",
+                                "startdate": "2025-04-26T00:00:00.000Z",
+                                "enddate": "2025-05-04T21:59:00.000Z"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "\n                         Zomervakantie \n                    ",
+                        "compulsorydates": "true",
+                        "regions": [
+                            {
+                                "region": "noord",
+                                "startdate": "2025-07-12T00:00:00.000Z",
+                                "enddate": "2025-08-24T21:59:00.000Z"
+                            },
+                            {
+                                "region": "midden",
+                                "startdate": "2025-07-19T00:00:00.000Z",
+                                "enddate": "2025-08-31T21:59:00.000Z"
+                            },
+                            {
+                                "region": "zuid",
+                                "startdate": "2025-07-05T00:00:00.000Z",
+                                "enddate": "2025-08-17T21:59:00.000Z"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ],
+        "notice": "\n        \n            &sup1; Voor de herfst- en voorjaarsvakanties en de extra week meivakantie geeft het ministerie van OCW alleen adviesdata. Scholen mogen hier dus van afwijken. Het ministerie adviseert om bij de school na te vragen op welke dagen deze gesloten is in verband met vakantie.\n         \n    ",
+        "authorities": [
+            "\n             Ministerie van Onderwijs, Cultuur en Wetenschap \n        "
+        ],
+        "creators": [
+            "\n            Ministerie van Onderwijs, Cultuur en Wetenschap\n        "
+        ],
+        "license": "CC0 1.0 Universal",
+        "rightsholders": [
+            "Ministerie van Algemene Zaken"
+        ],
+        "language": "nl-NL",
+        "location": "Nederland",
+        "lastmodified": "2025-05-07T06:58:41.060Z"
+    },
+    {
+        "id": "94f2a45a-eefe-44a4-b4bb-33be9c260047",
+        "type": "schoolvakanties",
+        "canonical": "https://www.rijksoverheid.nl/onderwerpen/schoolvakanties/overzicht-schoolvakanties-per-schooljaar/overzicht-schoolvakanties-2025-2026",
+        "content": [
+            {
+                "title": "Overzicht schoolvakanties schooljaar 2025-2026",
+                "schoolyear": "\n              2025-2026 \n            ",
+                "vacations": [
+                    {
+                        "type": "\n                         Herfstvakantie \n                    ",
+                        "compulsorydates": "false",
+                        "regions": [
+                            {
+                                "region": "noord",
+                                "startdate": "2025-10-18T00:00:00.000Z",
+                                "enddate": "2025-10-26T22:59:00.000Z"
+                            },
+                            {
+                                "region": "midden",
+                                "startdate": "2025-10-18T00:00:00.000Z",
+                                "enddate": "2025-10-26T22:59:00.000Z"
+                            },
+                            {
+                                "region": "zuid",
+                                "startdate": "2025-10-11T00:00:00.000Z",
+                                "enddate": "2025-10-19T21:59:00.000Z"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "\n                         Kerstvakantie \n                    ",
+                        "compulsorydates": "true",
+                        "regions": [
+                            {
+                                "region": "heel Nederland",
+                                "startdate": "2025-12-20T00:00:00.000Z",
+                                "enddate": "2026-01-04T22:59:00.000Z"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "\n                         Voorjaarsvakantie \n                    ",
+                        "compulsorydates": "false",
+                        "regions": [
+                            {
+                                "region": "noord",
+                                "startdate": "2026-02-21T00:00:00.000Z",
+                                "enddate": "2026-03-01T22:59:00.000Z"
+                            },
+                            {
+                                "region": "midden",
+                                "startdate": "2026-02-14T00:00:00.000Z",
+                                "enddate": "2026-02-22T22:59:00.000Z"
+                            },
+                            {
+                                "region": "zuid",
+                                "startdate": "2026-02-14T00:00:00.000Z",
+                                "enddate": "2026-02-22T22:59:00.000Z"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "\n                         Meivakantie \n                    ",
+                        "compulsorydates": "false",
+                        "regions": [
+                            {
+                                "region": "heel Nederland",
+                                "startdate": "2026-04-25T00:00:00.000Z",
+                                "enddate": "2026-05-03T21:59:00.000Z"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "\n                         Zomervakantie \n                    ",
+                        "compulsorydates": "true",
+                        "regions": [
+                            {
+                                "region": "noord",
+                                "startdate": "2026-07-04T00:00:00.000Z",
+                                "enddate": "2026-08-16T21:59:00.000Z"
+                            },
+                            {
+                                "region": "midden",
+                                "startdate": "2026-07-18T00:00:00.000Z",
+                                "enddate": "2026-08-30T21:59:00.000Z"
+                            },
+                            {
+                                "region": "zuid",
+                                "startdate": "2026-07-11T00:00:00.000Z",
+                                "enddate": "2026-08-23T21:59:00.000Z"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ],
+        "notice": "\n        \n            &sup1; Voor deze vakantie geeft het ministerie van OCW alleen adviesdata. Scholen mogen hier dus van afwijken. Het ministerie adviseert om bij de school na te vragen op welke dagen deze gesloten is in verband met vakantie.\n         \n    ",
+        "authorities": [
+            "\n            Ministerie van Onderwijs, Cultuur en Wetenschap\n        "
+        ],
+        "creators": [
+            "\n            Ministerie van Onderwijs, Cultuur en Wetenschap\n        "
+        ],
+        "license": "CC0 1.0 Universal",
+        "rightsholders": [
+            "Ministerie van Algemene Zaken"
+        ],
+        "language": "nl-NL",
+        "location": "Nederland",
+        "lastmodified": "2025-05-07T06:58:41.060Z"
+    },
+    {
+        "id": "623a186a-32f5-4fcc-bf3d-3406930dafe8",
+        "type": "schoolvakanties",
+        "canonical": "https://www.rijksoverheid.nl/onderwerpen/schoolvakanties/overzicht-schoolvakanties-per-schooljaar/overzicht-schoolvakanties-2026-2027",
+        "content": [
+            {
+                "title": "Overzicht schoolvakanties schooljaar 2026-2027",
+                "schoolyear": "\n              2026-2027 \n            ",
+                "vacations": [
+                    {
+                        "type": "\n                         Herfstvakantie \n                    ",
+                        "compulsorydates": "false",
+                        "regions": [
+                            {
+                                "region": "noord",
+                                "startdate": "2026-10-10T00:00:00.000Z",
+                                "enddate": "2026-10-18T21:59:00.000Z"
+                            },
+                            {
+                                "region": "midden",
+                                "startdate": "2026-10-17T00:00:00.000Z",
+                                "enddate": "2026-10-25T22:59:00.000Z"
+                            },
+                            {
+                                "region": "zuid",
+                                "startdate": "2026-10-17T00:00:00.000Z",
+                                "enddate": "2026-10-25T22:59:00.000Z"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "\n                         Kerstvakantie \n                    ",
+                        "compulsorydates": "true",
+                        "regions": [
+                            {
+                                "region": "heel Nederland",
+                                "startdate": "2026-12-19T00:00:00.000Z",
+                                "enddate": "2027-01-03T22:59:00.000Z"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "\n                         Voorjaarsvakantie \n                    ",
+                        "compulsorydates": "false",
+                        "regions": [
+                            {
+                                "region": "noord",
+                                "startdate": "2027-02-20T00:00:00.000Z",
+                                "enddate": "2027-02-28T22:59:00.000Z"
+                            },
+                            {
+                                "region": "midden",
+                                "startdate": "2027-02-20T00:00:00.000Z",
+                                "enddate": "2027-02-28T22:59:00.000Z"
+                            },
+                            {
+                                "region": "zuid",
+                                "startdate": "2027-02-13T00:00:00.000Z",
+                                "enddate": "2027-02-21T22:59:00.000Z"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "\n                         Meivakantie \n                    ",
+                        "compulsorydates": "false",
+                        "regions": [
+                            {
+                                "region": "heel Nederland",
+                                "startdate": "2027-04-24T00:00:00.000Z",
+                                "enddate": "2027-05-02T21:59:00.000Z"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "\n                         Zomervakantie \n                    ",
+                        "compulsorydates": "true",
+                        "regions": [
+                            {
+                                "region": "noord",
+                                "startdate": "2027-07-10T00:00:00.000Z",
+                                "enddate": "2027-08-22T21:59:00.000Z"
+                            },
+                            {
+                                "region": "midden",
+                                "startdate": "2027-07-17T00:00:00.000Z",
+                                "enddate": "2027-08-29T21:59:00.000Z"
+                            },
+                            {
+                                "region": "zuid",
+                                "startdate": "2027-07-24T00:00:00.000Z",
+                                "enddate": "2027-09-05T21:59:00.000Z"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ],
+        "notice": "\n        \n            &sup1; Voor de herfst- en voorjaarsvakanties en de extra week meivakantie geeft het ministerie van OCW alleen adviesdata. Scholen mogen hier dus van afwijken. Het ministerie adviseert om bij de school na te vragen op welke dagen deze gesloten is in verband met vakantie.\n         \n    ",
+        "authorities": [
+            "\n            Ministerie van Onderwijs, Cultuur en Wetenschap\n        "
+        ],
+        "creators": [
+            "\n            Ministerie van Onderwijs, Cultuur en Wetenschap\n        "
+        ],
+        "license": "CC0 1.0 Universal",
+        "rightsholders": [
+            "Ministerie van Algemene Zaken"
+        ],
+        "language": "nl-NL",
+        "location": "Nederland",
+        "lastmodified": "2025-05-07T06:58:41.060Z"
+    },
+    {
+        "id": "8f62b621-21ca-4d31-8a6c-b54419ffbab4",
+        "type": "schoolvakanties",
+        "canonical": "https://www.rijksoverheid.nl/onderwerpen/schoolvakanties/overzicht-schoolvakanties-per-schooljaar/overzicht-schoolvakanties-2027-2028",
+        "content": [
+            {
+                "title": "Overzicht schoolvakanties schooljaar 2027-2028",
+                "schoolyear": "\n              2027-2028 \n            ",
+                "vacations": [
+                    {
+                        "type": "\n                         Herfstvakantie \n                    ",
+                        "compulsorydates": "false",
+                        "regions": [
+                            {
+                                "region": "noord",
+                                "startdate": "2027-10-16T00:00:00.000Z",
+                                "enddate": "2027-10-24T21:59:00.000Z"
+                            },
+                            {
+                                "region": "midden",
+                                "startdate": "2027-10-16T00:00:00.000Z",
+                                "enddate": "2027-10-24T21:59:00.000Z"
+                            },
+                            {
+                                "region": "zuid",
+                                "startdate": "2027-10-23T00:00:00.000Z",
+                                "enddate": "2027-10-31T22:59:00.000Z"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "\n                         Kerstvakantie \n                    ",
+                        "compulsorydates": "true",
+                        "regions": [
+                            {
+                                "region": "heel Nederland",
+                                "startdate": "2027-12-25T00:00:00.000Z",
+                                "enddate": "2028-01-09T22:59:00.000Z"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "\n                         Voorjaarsvakantie \n                    ",
+                        "compulsorydates": "false",
+                        "regions": [
+                            {
+                                "region": "noord",
+                                "startdate": "2028-02-19T00:00:00.000Z",
+                                "enddate": "2028-02-27T22:59:00.000Z"
+                            },
+                            {
+                                "region": "midden",
+                                "startdate": "2028-02-26T00:00:00.000Z",
+                                "enddate": "2028-03-05T22:59:00.000Z"
+                            },
+                            {
+                                "region": "zuid",
+                                "startdate": "2028-02-26T00:00:00.000Z",
+                                "enddate": "2028-03-05T22:59:00.000Z"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "\n                         Meivakantie \n                    ",
+                        "compulsorydates": "false",
+                        "regions": [
+                            {
+                                "region": "heel Nederland",
+                                "startdate": "2028-04-29T00:00:00.000Z",
+                                "enddate": "2028-05-07T21:59:00.000Z"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "\n                         Zomervakantie \n                    ",
+                        "compulsorydates": "true",
+                        "regions": [
+                            {
+                                "region": "noord",
+                                "startdate": "2028-07-15T00:00:00.000Z",
+                                "enddate": "2028-08-27T21:59:00.000Z"
+                            },
+                            {
+                                "region": "midden",
+                                "startdate": "2028-07-08T00:00:00.000Z",
+                                "enddate": "2028-08-20T21:59:00.000Z"
+                            },
+                            {
+                                "region": "zuid",
+                                "startdate": "2028-07-22T00:00:00.000Z",
+                                "enddate": "2028-09-03T21:59:00.000Z"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ],
+        "notice": "\n        \n            &sup1; Voor de herfst- en voorjaarsvakanties en de extra week meivakantie geeft het ministerie van OCW alleen adviesdata. Scholen mogen hier dus van afwijken. Het ministerie adviseert om bij de school na te vragen op welke dagen deze gesloten is in verband met vakantie.\n         \n    ",
+        "authorities": [
+            "\n            Ministerie van Onderwijs, Cultuur en Wetenschap\n        "
+        ],
+        "creators": [
+            "\n            Ministerie van Onderwijs, Cultuur en Wetenschap\n        "
+        ],
+        "license": "CC0 1.0 Universal",
+        "rightsholders": [
+            "Ministerie van Algemene Zaken"
+        ],
+        "language": "nl-NL",
+        "location": "Nederland",
+        "lastmodified": "2025-05-07T06:58:41.060Z"
+    },
+    {
+        "id": "94fb93d7-e7a8-42b3-bc0d-72a1e17657f2",
+        "type": "schoolvakanties",
+        "canonical": "https://www.rijksoverheid.nl/onderwerpen/schoolvakanties/overzicht-schoolvakanties-per-schooljaar/overzicht-schoolvakanties-2028-2029",
+        "content": [
+            {
+                "title": "Overzicht schoolvakanties schooljaar 2028-2029",
+                "schoolyear": "\n              2028-2029 \n            ",
+                "vacations": [
+                    {
+                        "type": "\n                         Herfstvakantie \n                    ",
+                        "compulsorydates": "false",
+                        "regions": [
+                            {
+                                "region": "noord",
+                                "startdate": "2028-10-14T00:00:00.000Z",
+                                "enddate": "2028-10-22T21:59:00.000Z"
+                            },
+                            {
+                                "region": "midden",
+                                "startdate": "2028-10-21T00:00:00.000Z",
+                                "enddate": "2028-10-29T22:59:00.000Z"
+                            },
+                            {
+                                "region": "zuid",
+                                "startdate": "2028-10-21T00:00:00.000Z",
+                                "enddate": "2028-10-29T22:59:00.000Z"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "\n                         Kerstvakantie \n                    ",
+                        "compulsorydates": "true",
+                        "regions": [
+                            {
+                                "region": "heel Nederland",
+                                "startdate": "2028-12-23T00:00:00.000Z",
+                                "enddate": "2029-01-07T22:59:00.000Z"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "\n                         Voorjaarsvakantie \n                    ",
+                        "compulsorydates": "false",
+                        "regions": [
+                            {
+                                "region": "noord",
+                                "startdate": "2029-02-17T00:00:00.000Z",
+                                "enddate": "2029-02-25T22:59:00.000Z"
+                            },
+                            {
+                                "region": "midden",
+                                "startdate": "2029-02-17T00:00:00.000Z",
+                                "enddate": "2029-02-25T22:59:00.000Z"
+                            },
+                            {
+                                "region": "zuid",
+                                "startdate": "2029-02-10T00:00:00.000Z",
+                                "enddate": "2029-02-18T22:59:00.000Z"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "\n                         Meivakantie \n                    ",
+                        "compulsorydates": "false",
+                        "regions": [
+                            {
+                                "region": "heel Nederland",
+                                "startdate": "2029-04-28T00:00:00.000Z",
+                                "enddate": "2029-05-06T21:59:00.000Z"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "\n                         Zomervakantie \n                    ",
+                        "compulsorydates": "true",
+                        "regions": [
+                            {
+                                "region": "noord",
+                                "startdate": "2029-07-21T00:00:00.000Z",
+                                "enddate": "2029-09-02T21:59:00.000Z"
+                            },
+                            {
+                                "region": "midden",
+                                "startdate": "2029-07-07T00:00:00.000Z",
+                                "enddate": "2029-08-19T21:59:00.000Z"
+                            },
+                            {
+                                "region": "zuid",
+                                "startdate": "2029-07-14T00:00:00.000Z",
+                                "enddate": "2029-08-26T21:59:00.000Z"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ],
+        "notice": "\n        \n            &sup1; Voor de herfst- en voorjaarsvakanties en de extra week meivakantie geeft het ministerie van OCW alleen adviesdata. Scholen mogen hier dus van afwijken. Het ministerie adviseert om bij de school na te vragen op welke dagen deze gesloten is in verband met vakantie.\n         \n    ",
+        "authorities": [
+            "\n            Ministerie van Onderwijs, Cultuur en Wetenschap\n        "
+        ],
+        "creators": [
+            "\n            Ministerie van Onderwijs, Cultuur en Wetenschap\n        "
+        ],
+        "license": "CC0 1.0 Universal",
+        "rightsholders": [
+            "Ministerie van Algemene Zaken"
+        ],
+        "language": "nl-NL",
+        "location": "Nederland",
+        "lastmodified": "2025-05-07T06:58:41.060Z"
+    },
+    {
+        "id": "94e1f5ac-47a3-4444-8825-534e7148a7a0",
+        "type": "schoolvakanties",
+        "canonical": "https://www.rijksoverheid.nl/onderwerpen/schoolvakanties/overzicht-schoolvakanties-per-schooljaar/overzicht-schoolvakanties-2029-2030",
+        "content": [
+            {
+                "title": "Overzicht schoolvakanties schooljaar 2029-2030",
+                "schoolyear": "\n              2029-2030 \n            ",
+                "vacations": [
+                    {
+                        "type": "\n                         Herfstvakantie \n                    ",
+                        "compulsorydates": "false",
+                        "regions": [
+                            {
+                                "region": "noord",
+                                "startdate": "2029-10-20T00:00:00.000Z",
+                                "enddate": "2029-10-28T22:59:00.000Z"
+                            },
+                            {
+                                "region": "midden",
+                                "startdate": "2029-10-20T00:00:00.000Z",
+                                "enddate": "2029-10-28T22:59:00.000Z"
+                            },
+                            {
+                                "region": "zuid",
+                                "startdate": "2029-10-13T00:00:00.000Z",
+                                "enddate": "2029-10-21T21:59:00.000Z"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "\n                         Kerstvakantie \n                    ",
+                        "compulsorydates": "true",
+                        "regions": [
+                            {
+                                "region": "heel Nederland",
+                                "startdate": "2029-12-22T00:00:00.000Z",
+                                "enddate": "2030-01-06T22:59:00.000Z"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "\n                         Voorjaarsvakantie \n                    ",
+                        "compulsorydates": "false",
+                        "regions": [
+                            {
+                                "region": "noord",
+                                "startdate": "2030-02-16T00:00:00.000Z",
+                                "enddate": "2030-02-24T22:59:00.000Z"
+                            },
+                            {
+                                "region": "midden",
+                                "startdate": "2030-02-23T00:00:00.000Z",
+                                "enddate": "2030-03-03T22:59:00.000Z"
+                            },
+                            {
+                                "region": "zuid",
+                                "startdate": "2030-02-23T00:00:00.000Z",
+                                "enddate": "2030-03-03T22:59:00.000Z"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "\n                         Meivakantie \n                    ",
+                        "compulsorydates": "false",
+                        "regions": [
+                            {
+                                "region": "heel Nederland",
+                                "startdate": "2030-04-27T00:00:00.000Z",
+                                "enddate": "2030-05-05T21:59:00.000Z"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "\n                         Zomervakantie \n                    ",
+                        "compulsorydates": "true",
+                        "regions": [
+                            {
+                                "region": "noord",
+                                "startdate": "2030-07-20T00:00:00.000Z",
+                                "enddate": "2030-09-01T21:59:00.000Z"
+                            },
+                            {
+                                "region": "midden",
+                                "startdate": "2030-07-13T00:00:00.000Z",
+                                "enddate": "2030-08-25T21:59:00.000Z"
+                            },
+                            {
+                                "region": "zuid",
+                                "startdate": "2030-07-06T00:00:00.000Z",
+                                "enddate": "2030-08-18T21:59:00.000Z"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ],
+        "notice": "\n        \n            &sup1; Voor de herfst- en voorjaarsvakanties en de extra week meivakantie geeft het ministerie van OCW alleen adviesdata. Scholen mogen hier dus van afwijken. Het ministerie adviseert om bij de school na te vragen op welke dagen deze gesloten is in verband met vakantie.\n         \n    ",
+        "authorities": [
+            "\n            Ministerie van Onderwijs, Cultuur en Wetenschap\n        "
+        ],
+        "creators": [
+            "\n            Ministerie van Onderwijs, Cultuur en Wetenschap\n        "
+        ],
+        "license": "CC0 1.0 Universal",
+        "rightsholders": [
+            "Ministerie van Algemene Zaken"
+        ],
+        "language": "nl-NL",
+        "location": "Nederland",
+        "lastmodified": "2025-05-07T06:58:41.060Z"
+    }
+]

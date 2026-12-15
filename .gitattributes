@@ -1,0 +1,2 @@
+# Calendars keep the CRLF line ends of real exports.
+*.ics -text

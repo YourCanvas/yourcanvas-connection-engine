@@ -1,0 +1,61 @@
+{
+  "id": "mail.write",
+  "title": "Write a mail",
+  "description": "Sends a mail from your account through the new compose window. It waits for your approval first. Separate several recipients with commas.",
+  "effect": "action",
+  "input": {
+    "type": "object",
+    "properties": {
+      "to": { "type": "string", "minLength": 3 },
+      "cc": { "type": "string", "minLength": 3 },
+      "subject": { "type": "string" },
+      "body": { "type": "string" }
+    },
+    "required": ["to", "subject", "body"],
+    "additionalProperties": false
+  },
+  "output": {
+    "type": "object",
+    "properties": {
+      "id": { "type": "string", "minLength": 1 },
+      "to": { "type": "string" },
+      "subject": { "type": "string" },
+      "sentAt": { "type": "string", "minLength": 1 }
+    },
+    "required": ["id", "to", "subject", "sentAt"],
+    "additionalProperties": false
+  },
+  "steps": [
+    { "goto": "/write" },
+    { "fill": "#to-entry", "value": "{input.to}", "press": "Enter" },
+    { "fill": "#subject", "value": "{input.subject}" },
+    { "fill": "#body", "value": "{input.body}" },
+    { "click": "#send", "acts": true },
+    { "wait": "#send-result" },
+    {
+      "extract": {
+        "id": { "page": "#sent-id" },
+        "to": { "page": "#send-result .to" },
+        "subject": { "page": "#send-result .subject" },
+        "sentAt": { "page": "#send-result time.sent-at", "get": "@datetime", "type": "date" }
+      },
+      "as": "receipt"
+    }
+  ],
+  "returns": "receipt",
+  "readBack": [
+    { "selector": "#to-chips", "entries": ".chip", "input": "to" },
+    { "selector": "#cc-chips", "entries": ".chip", "input": "cc" },
+    { "selector": "#subject", "input": "subject" },
+    { "selector": "#body", "input": "body" }
+  ],
+  "confirm": {
+    "operation": "sent.list",
+    "input": {},
+    "pairs": [
+      { "row": "to", "receipt": "to" },
+      { "row": "subject", "receipt": "subject" },
+      { "row": "sentAt", "receipt": "sentAt" }
+    ]
+  }
+}
