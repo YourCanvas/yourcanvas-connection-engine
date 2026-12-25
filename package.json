@@ -12,7 +12,7 @@
   "scripts": {
     "typecheck": "tsc --noEmit",
     "lint": "yourcanvas-comments",
-    "test": "node --import ./test/support/isolate.ts --test 'test/*.test.ts'",
+    "test": "node --import ./test/support/isolate.ts --test --test-global-setup=./test/support/run.ts 'test/*.test.ts'",
     "test:browser": "sh test/browser/run.sh"
   },
   "dependencies": {
