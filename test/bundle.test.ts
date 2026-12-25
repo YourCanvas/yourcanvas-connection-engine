@@ -446,9 +446,11 @@ test("the same bundle signed again by the reserve key is taken as the reserve's:
   const keys = [...KEYS, publicKeyOf(reserve.privateKey)];
   const first = signed(5, [WEBMAIL_PACKAGE]);
   const { dirs, host, engine, device, catalogue } = await galleryEngine(t, first, undefined, keys);
-  const taken = await waitFor(catalogue, (c) => c.serial === 5);
-  host.gallery = { bundle: first.bundle, signature: signBundle(first.bundle, reserve.privateKey) };
-  await waitFor(catalogue, (c) => c.refreshedAt !== taken.refreshedAt);
+  await waitFor(catalogue, (c) => c.serial === 5);
+  const signature = signBundle(first.bundle, reserve.privateKey);
+  host.gallery = { bundle: first.bundle, signature };
+  const kept = path.join(keptIn(dirs.home, first.bundle), "sources-bundle.sig");
+  await waitFor(async () => (await catalogue(), readFileSync(kept)), (now) => now.equals(signature));
   host.gallery = signed(6, [WEBMAIL_PACKAGE]);
   const now = await waitFor(catalogue, (c) => c.problem !== undefined);
   assert.equal(now.serial, 5);
