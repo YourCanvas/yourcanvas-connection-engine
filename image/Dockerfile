@@ -1,4 +1,4 @@
-FROM node:26-trixie-slim@sha256:abe7e5a82b61a8ef67b315b85497c9e65173387ccf2f4a029248184b8e020be5 AS base
+FROM node:26-trixie-slim@sha256:a74d637856659a6f5bb7e8e815a0c9c0be1901711ae0d0279c1e8a53e8d0c27e AS base
 # The browsers run as the user yce, never as root: Chromium sandboxes web pages only for an ordinary user.
 RUN apt-get update && apt-get install -y --no-install-recommends \
     chromium chromium-l10n chromium-sandbox tigervnc-standalone-server xdotool fonts-liberation ca-certificates tzdata \
