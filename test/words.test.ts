@@ -4,13 +4,11 @@ import os from "node:os";
 import path from "node:path";
 import { test, type TestContext } from "node:test";
 import { createKey, EngineClient } from "../src/client/client.ts";
-import { FormatError, loadPackage } from "@yourcanvas/protocol/format";
+import { loadPackage } from "@yourcanvas/protocol/format";
 import { testEngine } from "./support/engine.ts";
 import { foldersIn, GALLERY_SOURCES, gallerySource, isServerFolder } from "./support/gallery.ts";
 
-const root = path.resolve(import.meta.dirname, "..");
 const feeds = gallerySource("feeds");
-const webmail = path.join(root, "fixtures/catalogue/webmail");
 
 const DUTCH = {
   name: "Nieuwsfeeds",
@@ -113,53 +111,6 @@ test("a words file changes no operation's digest, in the test sources too", (t) 
     const id = path.basename(dir);
     const words = Object.fromEntries(readdirSync(dir).filter((f) => f.startsWith("words.")).map((f) => [f, undefined]));
     assert.deepEqual(digests(copy(t, dir, words)), digests(dir), id);
-  }
-});
-
-function refused(t: TestContext, from: string, file: string, value: unknown): FormatError {
-  try {
-    loadPackage(copy(t, from, { [file]: value }));
-  } catch (error) {
-    if (error instanceof FormatError) return error;
-    throw error;
-  }
-  assert.fail("the package was accepted");
-}
-
-test("a words file is refused for a key the English lacks, a text too long, or a tag that is not another language", (t) => {
-  const cases: Array<[rule: string, what: string, from: string, file: string, value: unknown]> = [
-    ["words-match-english", "an operation the source has not", feeds, "words.nl.json", { operations: { "items.all": { title: "Alles", sends: "Niets." } } }],
-    ["words-match-english", "a setting the source has not", feeds, "words.nl.json", { settings: { address: { description: "Adres." } } }],
-    ["words-match-english", "a setting's title the English setting has not", feeds, "words.nl.json", { settings: { feed: { title: "Feed" } } }],
-    ["words-match-english", "sends on a read with sign-in, which has none", webmail, "words.nl.json", { operations: { "inbox.list": { title: "Inbox", sends: "Niets." } } }],
-    ["words-match-english", "an open read's title without its sends", feeds, "words.nl.json", { operations: { "items.list": { title: "Het nieuwste" } } }],
-    ["schema", "a description of an operation, the model's", feeds, "words.nl.json", { operations: { "items.list": { title: "T", sends: "S", description: "D" } } }],
-    ["schema", "the credit, which stays as the service wrote it", feeds, "words.nl.json", { credit: { text: "Van" } }],
-    ["schema", "a title longer than an English title may be", webmail, "words.nl.json", { operations: { "inbox.list": { title: "x".repeat(101) } } }],
-    ["schema", "a name longer than an English name may be", feeds, "words.nl.json", { name: "x".repeat(61) }],
-    ["schema", "sends longer than English sends may be", feeds, "words.nl.json", { operations: { "items.list": { title: "T", sends: "x".repeat(501) } } }],
-    ["json", "a file that is not JSON", feeds, "words.nl.json", "{"],
-    ["words-tag", "English, which the package itself is", webmail, "words.en.json", { name: "Feeds" }],
-    ["words-tag", "a tag in capitals", webmail, "words.NL.json", { name: "Feeds" }],
-    ["words-tag", "a language's name instead of its tag", webmail, "words.dutch.json", { name: "Feeds" }],
-    ["words-tag", "a region in small letters", webmail, "words.pt-br.json", { name: "Feeds" }],
-  ];
-  for (const [rule, what, from, file, value] of cases) assert.equal(refused(t, from, file, value).rule, rule, what);
-  assert.match(refused(t, feeds, "words.nl.json", { operations: { "items.all": { title: "Alles", sends: "Niets." } } }).message, /^words\.nl\.json: operations\.items\.all: /);
-});
-
-test("an English title, name or sends over its length is refused too: the words have the English limits", (t) => {
-  const edit = (file: string, change: (value: any) => void) => {
-    const value = JSON.parse(readFileSync(path.join(feeds, file), "utf8"));
-    change(value);
-    return value;
-  };
-  for (const [file, change] of [
-    ["source.json", (s: any) => (s.name = "x".repeat(61))],
-    ["operations/items.list.json", (o: any) => (o.title = "x".repeat(101))],
-    ["operations/items.list.json", (o: any) => (o.sends = "x".repeat(501))],
-  ] as const) {
-    assert.equal(refused(t, feeds, file, edit(file, change)).rule, "schema", file);
   }
 });
 

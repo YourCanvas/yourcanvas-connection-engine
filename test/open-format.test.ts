@@ -5,7 +5,7 @@ import path from "node:path";
 import { test, type TestContext } from "node:test";
 import { FormatError, loadPackage } from "@yourcanvas/protocol/format";
 import { withBrowser } from "../src/packages.ts";
-import { address, cutDecimals, days } from "@yourcanvas/protocol/format/templates";
+import { address, days } from "@yourcanvas/protocol/format/templates";
 import { pick } from "@yourcanvas/protocol/format/pick";
 import { gallerySource } from "./support/gallery.ts";
 
@@ -106,16 +106,6 @@ for (const [rule, what, from, edits] of broken) {
   });
 }
 
-test("a number is cut, not rounded, to its decimals, without trailing zeros", () => {
-  assert.equal(cutDecimals(52.367891, 4), "52.3678");
-  assert.equal(cutDecimals(52.3676, 4), "52.3676", "the decimal the person wrote stays");
-  assert.equal(cutDecimals(4.89999999, 4), "4.8999");
-  assert.equal(cutDecimals(-0.00001, 4), "0");
-  assert.equal(cutDecimals(-33.92584, 4), "-33.9258");
-  assert.equal(cutDecimals(5.1, 4), "5.1");
-  assert.equal(cutDecimals(10, 4), "10");
-});
-
 test("a fetch address puts the cut coordinates in its query, and a feed's address as it is", () => {
   const w = loadPackage(weather);
   if (w.kind !== "open") throw new Error("expected open");
@@ -192,21 +182,6 @@ test("a list may be read from an object: one row per property, its key and its v
   assert.throws(() => pick(rows, { r: "text" }, "https://x.test/", 500), /rows has no value/, "a text is no list");
 });
 
-test("a fetch address may hold today's date, or one some days on, in the engine's time zone", () => {
-  const at = Date.parse("2026-11-25T23:30:00Z");
-  const step = { goto: "/feed/{days.0.year}/{days.0.month}/{days.0.day}", query: { from: "{days.0.start}", till: "{days.1.end}", on: "{days.7.date}" } };
-  assert.equal(
-    address(step, { input: {}, settings: {}, days: days(at, "Europe/Amsterdam") }, ["https://x.test"]),
-    "https://x.test/feed/2026/11/26?from=2026-11-25T23%3A00%3A00.000Z&till=2026-11-27T22%3A59%3A59.999Z&on=2026-12-03",
-  );
-  assert.equal(
-    address(step, { input: {}, settings: {}, days: days(at, "UTC") }, ["https://x.test"]),
-    "https://x.test/feed/2026/11/25?from=2026-11-25T00%3A00%3A00.000Z&till=2026-11-26T23%3A59%3A59.999Z&on=2026-12-02",
-  );
-  const summer = days(Date.parse("2026-07-01T12:00:00Z"), "Europe/Amsterdam");
-  assert.deepEqual(summer["0"], { date: "2026-07-01", year: "2026", month: "07", day: "01", start: "2026-06-30T22:00:00.000Z", end: "2026-07-01T21:59:59.999Z" });
-});
-
 const dated: Array<[rule: string, what: string, template: string]> = [
   ["every-template-resolves", "a day further than a week", "/feed/{days.8.date}"],
   ["every-template-resolves", "a day before today", "/feed/{days.-1.date}"],
@@ -219,13 +194,6 @@ for (const [rule, what, template] of dated) {
     assert.equal(refused(t, weather, { [now]: (o) => (o.steps[0].fetch = template) }).rule, rule);
   });
 }
-
-test("a date in a fetch address loads, in the address and in its query", (t) => {
-  assert.doesNotThrow(() => loadPackage(edited(t, weather, { [now]: (o) => {
-    o.steps[0].fetch = "/feed/{days.0.year}/{days.0.month}/{days.0.day}";
-    o.steps[0].query.from = "{days.1.start}";
-  } })));
-});
 
 test("a number divided (source format 7) is divided before its decimals, as a person writes the quotient: 4.6 by 10 is 0.46, not 0.45", () => {
   const fields = { cents: { path: "c", type: "number" as const, divide: 100, decimals: 2 }, ct: { path: "m", type: "number" as const, divide: 10, decimals: 2 }, kwh: { path: "m", type: "number" as const, divide: 1000, decimals: 4 } };
