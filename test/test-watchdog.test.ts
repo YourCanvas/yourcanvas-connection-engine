@@ -15,8 +15,8 @@ test("a test file that hangs is stopped at its time limit, with a plain reason",
 test("hangs in its cleanup", (t) => { t.after(() => new Promise(() => setInterval(() => {}, 1000))); });\n`);
   const started = Date.now();
   const child = spawn(process.execPath, ["--import", ISOLATE, "--test", "--test-timeout=500", file], {
-    // Without the outer run's context, so the child runs its file instead of reporting to this one.
-    env: { ...Object.fromEntries(Object.entries(process.env).filter(([k]) => k !== "NODE_TEST_CONTEXT")), YCE_TEST_FILE_LIMIT_MS: "1500" },
+    // Without the outer run's context and shard, so the child runs its file instead of reporting to this one.
+    env: { ...Object.fromEntries(Object.entries(process.env).filter(([k]) => k !== "NODE_TEST_CONTEXT" && k !== "NODE_OPTIONS")), YCE_TEST_FILE_LIMIT_MS: "1500" },
     stdio: ["ignore", "pipe", "pipe"],
   });
   let out = "";
@@ -38,7 +38,7 @@ test("the run that starts the files has no such limit: only each file's own proc
   for (const name of ["a", "b"]) writeFileSync(path.join(dir, `${name}.test.ts`), `import { test } from "node:test";
 test("takes a second", () => new Promise((r) => setTimeout(r, 1000)));\n`);
   const child = spawn(process.execPath, ["--import", ISOLATE, "--test", "--test-concurrency=1", path.join(dir, "*.test.ts")], {
-    env: { ...Object.fromEntries(Object.entries(process.env).filter(([k]) => k !== "NODE_TEST_CONTEXT")), YCE_TEST_FILE_LIMIT_MS: "1500" },
+    env: { ...Object.fromEntries(Object.entries(process.env).filter(([k]) => k !== "NODE_TEST_CONTEXT" && k !== "NODE_OPTIONS")), YCE_TEST_FILE_LIMIT_MS: "1500" },
     stdio: ["ignore", "pipe", "pipe"],
   });
   let out = "";
